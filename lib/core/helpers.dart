@@ -1,0 +1,170 @@
+import 'package:edu_hub/Models/ai_services_model.dart';
+import 'package:edu_hub/Models/onboarding_page_model.dart';
+import 'package:edu_hub/Models/student_services_model.dart';
+import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
+import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
+import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
+import 'package:edu_hub/presentation/resources/colors.dart';
+import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/presentation/resources/images_provider.dart';
+import 'package:edu_hub/presentation/resources/routes_manger.dart';
+import 'package:edu_hub/presentation/signup/widgets/signup_guardian_form.dart';
+import 'package:edu_hub/presentation/signup/widgets/signup_password_form.dart';
+import 'package:edu_hub/presentation/signup/widgets/signup_personal_form.dart';
+import 'package:edu_hub/presentation/smart_summaries/smart_summaries_screen.dart';
+import 'package:flutter/cupertino.dart';
+
+String kLocale = kEngLocale;
+String kEngLocale = 'en';
+String kArabicLocale = 'ar';
+List<Widget> signupPages = [
+  SignupPersonalForm(),
+  SignupGuardianForm(),
+  SignupPasswordForm(),
+];
+List<StudentServicesModel> getStudentServicesList(BuildContext context) => [
+  StudentServicesModel(
+    title: context.text.AcademicResults,
+    icon: CupertinoIcons.doc_text,
+    color: kAcademicResultsColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.UniversityMail,
+    icon: CupertinoIcons.mail,
+    color: kUniversityMailColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.Fees,
+    icon: CupertinoIcons.money_dollar_circle,
+    color: kFeesColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.MilitaryEducation,
+    icon: CupertinoIcons.shield,
+    color: kMilitaryEducationColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.Specialization,
+    icon: CupertinoIcons.bookmark,
+    color: kSpecializationColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.ElectiveCourses,
+    icon: CupertinoIcons.book,
+    color: kElectiveCoursesColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.MyCourses,
+    icon: CupertinoIcons.book_circle,
+    color: kMyCoursesColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.Schedules,
+    icon: CupertinoIcons.calendar,
+    color: kSchedulesColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.StudentHospital,
+    icon: CupertinoIcons.heart,
+    color: kStudentHospitalColor,
+    onTap: () {},
+  ),
+  StudentServicesModel(
+    title: context.text.Services,
+    icon: CupertinoIcons.gear,
+    color: kServicesColor,
+    onTap: () {},
+  ),
+  // StudentServices(
+  //   title: context.text.PersonalData,
+  //   icon: CupertinoIcons.person_crop_circle,
+  //   color: kPersonalDataColor,
+  // ),
+  // StudentServices(
+  //   title: context.text.VaccineData,
+  //   icon: CupertinoIcons.heart,
+  //   color: kVaccineDataColor,
+  // ),
+  // StudentServices(
+  //   title: context.text.IDCards,
+  //   icon: CupertinoIcons.creditcard,
+  //   color: kIDCardsColor,
+  // ),
+  // StudentServices(
+  //   title: context.text.Questionnaire,
+  //   icon: CupertinoIcons.question_circle,
+  //   color: kQuestionnaireColor,
+  // ),
+];
+
+List<OnboardingPageModel> getOnboardingPages(BuildContext context) {
+  return [
+    OnboardingPageModel(
+      img: KImagesProvider.kOnboarding1,
+      title: context.text.UNIVERSITYPORTAL,
+      sectTtle1: context.text.Welcometo,
+      sectTtle2: context.text.EduHub,
+      subTitle: context.text.Yoursmartacademic,
+    ),
+    OnboardingPageModel(
+      img: KImagesProvider.kOnboarding2,
+      title: context.text.ANALYTICS,
+      sectTtle1: context.text.TrackYour,
+      sectTtle2: context.text.Progress,
+      subTitle: context.text.Easilyviewyourgrades,
+    ),
+    OnboardingPageModel(
+      img: KImagesProvider.kOnboarding3,
+      title: context.text.AIPOWERED,
+      sectTtle1: context.text.AILearning,
+      sectTtle2: context.text.Assistant,
+      subTitle: context.text.UseAItoolstohelp,
+    ),
+  ];
+}
+
+List<AiServicesModel> getAiServicesList(BuildContext context) => [
+  AiServicesModel(
+    onTap: () {
+      RoutesManger.to(context, AiAssistantScreen.routeName);
+    },
+    title: context.text.AIAssistant,
+    icon: CupertinoIcons.sparkles,
+  ),
+  AiServicesModel(
+    onTap: () {
+      RoutesManger.to(context, QuizzesScreen.routeName);
+    },
+    title: context.text.Quizzes,
+    icon: CupertinoIcons.doc_append,
+  ),
+  AiServicesModel(
+    onTap: () {
+      RoutesManger.to(context, SmartSummariesScreen.routeName);
+    },
+
+    title: context.text.SmartSummaries,
+    icon: CupertinoIcons.book,
+  ),
+  AiServicesModel(
+    onTap: () {
+      RoutesManger.to(context, AcademicAchievementsScreen.routeName);
+    },
+    title: context.text.AcademicAchievements,
+    icon: CupertinoIcons.star,
+  ),
+];
+
+List<String> getSummaryLenths(BuildContext context) => [
+  context.text.Short,
+  context.text.Medium,
+  context.text.Long,
+];

@@ -1,0 +1,32 @@
+import 'package:edu_hub/Models/ai_services_model.dart';
+import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/presentation/home/widgets/ai_container.dart';
+import 'package:edu_hub/presentation/resources/app_sizes.dart';
+import 'package:flutter/cupertino.dart';
+
+class AiGrid extends StatelessWidget {
+  const AiGrid({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    List<AiServicesModel> services = getAiServicesList(context);
+    return GridView(
+      shrinkWrap: true,
+      physics: NeverScrollableScrollPhysics(),
+      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+        crossAxisCount: 2,
+        crossAxisSpacing: AppPadding.as16,
+        mainAxisSpacing: AppPadding.as16,
+        childAspectRatio: AppWidths.as183 / AppHights.as122,
+      ),
+      children: List.generate(
+        services.length,
+        (index) => AiContainer(
+          title: services[index].title,
+          icon: services[index].icon,
+          onTap: services[index].onTap,
+        ),
+      ),
+    );
+  }
+}

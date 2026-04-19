@@ -1,0 +1,127 @@
+import 'package:edu_hub/Models/ai_services_model.dart';
+import 'package:edu_hub/Models/student_services_model.dart';
+import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/presentation/home/widgets/home_icon_box.dart';
+import 'package:edu_hub/presentation/profile/profile_screen.dart';
+import 'package:edu_hub/presentation/resources/app_sizes.dart';
+import 'package:edu_hub/presentation/resources/colors.dart';
+import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/presentation/resources/routes_manger.dart';
+import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
+
+class CustomDrawer extends StatelessWidget {
+  const CustomDrawer({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    List<AiServicesModel> aiServices = getAiServicesList(context);
+    List<StudentServicesModel> studentServices = getStudentServicesList(
+      context,
+    );
+    return Drawer(
+      child: ListView(
+        children: [
+          KDrawerHeader(),
+          DrawerTitle(title: context.text.AITools),
+          DrawerListGenerator(list: aiServices, withColor: false),
+          DrawerTitle(title: context.text.StudentServices),
+          DrawerListGenerator(list: studentServices, withColor: true),
+        ],
+      ),
+    );
+  }
+}
+
+class DrawerListGenerator extends StatelessWidget {
+  const DrawerListGenerator({
+    super.key,
+    required this.list,
+    required this.withColor,
+  });
+
+  final List<dynamic> list;
+  final bool withColor;
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: List.generate(
+        list.length,
+        (index) => ListTile(
+          onTap: list[index].onTap,
+          leading: HomeIconBox(
+            color: withColor ? list[index].color : kPrimaryColor,
+            icon: list[index].icon,
+          ),
+          title: Text(
+            list[index].title,
+            style: context.textTheme.bodyMedium!.copyWith(color: kBodyText),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class KDrawerHeader extends StatelessWidget {
+  const KDrawerHeader({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      decoration: BoxDecoration(color: kPrimaryColor),
+      child: ListTile(
+        leading: CircleAvatar(
+          backgroundColor: kWhite,
+          child: Icon(Icons.person, color: kPrimaryColor),
+        ),
+        title: Text(
+          'data',
+          style: context.textTheme.bodyMedium!.copyWith(color: kWhite),
+        ),
+        subtitle: Text(
+          'data',
+          style: context.textTheme.displaySmall!.copyWith(color: kWhite),
+        ),
+        trailing: IconButton(
+          onPressed: () {
+            RoutesManger.toReplace(context, ProfileScreen.routeName);
+          },
+          icon: Icon(Icons.arrow_forward_rounded, color: kWhite),
+        ),
+      ),
+    );
+  }
+}
+
+class DrawerTitle extends StatelessWidget {
+  const DrawerTitle({super.key, required this.title});
+  final String title;
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: EdgeInsets.symmetric(
+        vertical: AppPadding.as16,
+        horizontal: AppPadding.as24,
+      ),
+      child: Row(
+        children: [
+          Container(
+            width: AppWidths.as32,
+            height: AppHights.as4,
+            decoration: BoxDecoration(
+              gradient: kGradient1,
+              borderRadius: BorderRadius.circular(999),
+            ),
+          ),
+          Gap(AppWidths.as8),
+          Text(
+            title,
+            style: context.textTheme.bodyMedium!.copyWith(color: kBodyText),
+          ),
+        ],
+      ),
+    );
+  }
+}

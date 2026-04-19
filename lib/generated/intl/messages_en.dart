@@ -1,0 +1,269 @@
+// DO NOT EDIT. This is code generated via package:intl/generate_localized.dart
+// This is a library that provides messages for a en locale. All the
+// messages from the main program should be duplicated here with the same
+// function name.
+
+// Ignore issues from commonly used lints in this file.
+// ignore_for_file:unnecessary_brace_in_string_interps, unnecessary_new
+// ignore_for_file:prefer_single_quotes,comment_references, directives_ordering
+// ignore_for_file:annotate_overrides,prefer_generic_function_type_aliases
+// ignore_for_file:unused_import, file_names, avoid_escaping_inner_quotes
+// ignore_for_file:unnecessary_string_interpolations, unnecessary_string_escapes
+
+import 'package:intl/intl.dart';
+import 'package:intl/message_lookup_by_library.dart';
+
+final messages = new MessageLookup();
+
+typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
+
+class MessageLookup extends MessageLookupByLibrary {
+  String get localeName => 'en';
+
+  final messages = _notInlinedMessages(_notInlinedMessages);
+  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "AIAssistant": MessageLookupByLibrary.simpleMessage("AI Assistant"),
+    "AILearning": MessageLookupByLibrary.simpleMessage("AI Learning"),
+    "AIPOWERED": MessageLookupByLibrary.simpleMessage("AI POWERED"),
+    "AITools": MessageLookupByLibrary.simpleMessage("AI Tools"),
+    "ANALYTICS": MessageLookupByLibrary.simpleMessage("ANALYTICS"),
+    "AcademicAchievements": MessageLookupByLibrary.simpleMessage(
+      "Academic Achievements",
+    ),
+    "AcademicResults": MessageLookupByLibrary.simpleMessage("Academic Results"),
+    "Alreadyhaveanaccount": MessageLookupByLibrary.simpleMessage(
+      "Already have an account?",
+    ),
+    "Apasswordresetlinkwillbesenttoyouremail":
+        MessageLookupByLibrary.simpleMessage(
+          "A password reset link will be sent to your email",
+        ),
+    "Areyousureyouwanttologout": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to log out?",
+    ),
+    "ArticleCorrection": MessageLookupByLibrary.simpleMessage(
+      "Article Correction",
+    ),
+    "ArtificialIntelligenceQuiz": MessageLookupByLibrary.simpleMessage(
+      "Artificial Intelligence Quiz",
+    ),
+    "Assistant": MessageLookupByLibrary.simpleMessage("Assistant"),
+    "AutoGrading": MessageLookupByLibrary.simpleMessage("Auto Grading"),
+    "BacktoLogin": MessageLookupByLibrary.simpleMessage("Back to Login"),
+    "Cancel": MessageLookupByLibrary.simpleMessage("Cancel"),
+    "ChangePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "ChooseLecturetoSummarize": MessageLookupByLibrary.simpleMessage(
+      "Choose Lecture to Summarize",
+    ),
+    "ChooseSubject": MessageLookupByLibrary.simpleMessage("Choose Subject"),
+    "Choosefromtheservices": MessageLookupByLibrary.simpleMessage(
+      "Choose from the services below to access your academic information and manage your account",
+    ),
+    "City": MessageLookupByLibrary.simpleMessage("City"),
+    "Completethequizwithinthe": MessageLookupByLibrary.simpleMessage(
+      "Complete the quiz within the time limit and submit your answers",
+    ),
+    "ComputerScience": MessageLookupByLibrary.simpleMessage("Computer Science"),
+    "ConfirmNewPassword": MessageLookupByLibrary.simpleMessage(
+      "Confirm New Password",
+    ),
+    "ConfirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "Confirmyourpassword": MessageLookupByLibrary.simpleMessage(
+      "Confirm your password",
+    ),
+    "Containsmultiplechoiceandessayquestions":
+        MessageLookupByLibrary.simpleMessage(
+          "Contains 3 multiple choice and 2 essay questions",
+        ),
+    "Continue": MessageLookupByLibrary.simpleMessage("Continue"),
+    "Country": MessageLookupByLibrary.simpleMessage("Country"),
+    "CreateAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
+    "CreateNewAccount": MessageLookupByLibrary.simpleMessage(
+      "Create New Account",
+    ),
+    "CreatePassword": MessageLookupByLibrary.simpleMessage("Create Password"),
+    "CreateSummary": MessageLookupByLibrary.simpleMessage("Create Summary"),
+    "CurrentPassword": MessageLookupByLibrary.simpleMessage("Current Password"),
+    "Dakahlia": MessageLookupByLibrary.simpleMessage("Dakahlia"),
+    "Department": MessageLookupByLibrary.simpleMessage("Department"),
+    "Donthaveanaccount": MessageLookupByLibrary.simpleMessage(
+      "Don\'t have an account?",
+    ),
+    "Duration": MessageLookupByLibrary.simpleMessage("Duration"),
+    "Easilyviewyourgrades": MessageLookupByLibrary.simpleMessage(
+      "Easily view your grades, courses, schedules, and exam results in one organized place.",
+    ),
+    "EduHub": MessageLookupByLibrary.simpleMessage("EduHub"),
+    "Egypt": MessageLookupByLibrary.simpleMessage("Egypt"),
+    "ElectiveCourses": MessageLookupByLibrary.simpleMessage("Elective Courses"),
+    "Email": MessageLookupByLibrary.simpleMessage("Email"),
+    "Entercurrentpassword": MessageLookupByLibrary.simpleMessage(
+      "Enter current password",
+    ),
+    "Enterguardianjob": MessageLookupByLibrary.simpleMessage(
+      "Enter guardian Job",
+    ),
+    "Enterguardianname": MessageLookupByLibrary.simpleMessage(
+      "Enter guardian name",
+    ),
+    "Enterguardianphone": MessageLookupByLibrary.simpleMessage(
+      "Enter guardian phone",
+    ),
+    "EnternationalID": MessageLookupByLibrary.simpleMessage(
+      "Enter national ID",
+    ),
+    "Enternewpassword": MessageLookupByLibrary.simpleMessage(
+      "Enter new password",
+    ),
+    "Enterpassword": MessageLookupByLibrary.simpleMessage("Enter password"),
+    "Enterusername": MessageLookupByLibrary.simpleMessage("Enter username"),
+    "Enteryourdetailstoresetyourpassword": MessageLookupByLibrary.simpleMessage(
+      "Enter your details to reset your password",
+    ),
+    "Enteryouremail": MessageLookupByLibrary.simpleMessage("Enter your email"),
+    "Enteryourfullname": MessageLookupByLibrary.simpleMessage(
+      "Enter your full name",
+    ),
+    "Enteryourphonenumber": MessageLookupByLibrary.simpleMessage(
+      "Enter your phone number",
+    ),
+    "Essayanswersareautomaticallyevaluated":
+        MessageLookupByLibrary.simpleMessage(
+          "Essay answers are automatically evaluated",
+        ),
+    "Faculty": MessageLookupByLibrary.simpleMessage("Faculty"),
+    "Fees": MessageLookupByLibrary.simpleMessage("Fees"),
+    "Fillinthedetailsbelowtocreateyouraccount":
+        MessageLookupByLibrary.simpleMessage(
+          "Fill in the details below to create your account",
+        ),
+    "ForgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password"),
+    "Forgotpasswordq": MessageLookupByLibrary.simpleMessage("Forgot password?"),
+    "FullName": MessageLookupByLibrary.simpleMessage("Full Name"),
+    "GetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
+    "Government": MessageLookupByLibrary.simpleMessage("Government"),
+    "GuardianInformation": MessageLookupByLibrary.simpleMessage(
+      "Guardian Information",
+    ),
+    "GuardianName": MessageLookupByLibrary.simpleMessage("Guardian Name"),
+    "GuardianPhone": MessageLookupByLibrary.simpleMessage("Guardian Phone"),
+    "HiImNovayourEduHubassistantHowcanIhelpyoutoday":
+        MessageLookupByLibrary.simpleMessage(
+          "Hi! I\'m Nova👋 your EduHub assistant. How can I help you today?",
+        ),
+    "IDCards": MessageLookupByLibrary.simpleMessage("ID Cards"),
+    "Job": MessageLookupByLibrary.simpleMessage("Job"),
+    "Level": MessageLookupByLibrary.simpleMessage("Level"),
+    "LogOut": MessageLookupByLibrary.simpleMessage("Log Out"),
+    "Login": MessageLookupByLibrary.simpleMessage("Login"),
+    "LoginNow": MessageLookupByLibrary.simpleMessage("Login Now"),
+    "Long": MessageLookupByLibrary.simpleMessage("Long"),
+    "Mansoura": MessageLookupByLibrary.simpleMessage("Mansoura"),
+    "MansouraUniversity": MessageLookupByLibrary.simpleMessage(
+      "Mansoura University",
+    ),
+    "Medium": MessageLookupByLibrary.simpleMessage("Medium"),
+    "MilitaryEducation": MessageLookupByLibrary.simpleMessage(
+      "Military Education",
+    ),
+    "MultipleChoice": MessageLookupByLibrary.simpleMessage("Multiple Choice"),
+    "Muslim": MessageLookupByLibrary.simpleMessage("Muslim"),
+    "MyCourses": MessageLookupByLibrary.simpleMessage("My Courses"),
+    "NameinArabic": MessageLookupByLibrary.simpleMessage("Name in Arabic"),
+    "NameinEnglish": MessageLookupByLibrary.simpleMessage("Name in English"),
+    "NationalID": MessageLookupByLibrary.simpleMessage("National ID"),
+    "Nationality": MessageLookupByLibrary.simpleMessage("Nationality"),
+    "NewPassword": MessageLookupByLibrary.simpleMessage("New Password"),
+    "NextStep": MessageLookupByLibrary.simpleMessage("Next Step"),
+    "NovaAI": MessageLookupByLibrary.simpleMessage("Nova AI"),
+    "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "PasswordSaved": MessageLookupByLibrary.simpleMessage("Password Saved"),
+    "PasswordSettings": MessageLookupByLibrary.simpleMessage(
+      "Password Settings",
+    ),
+    "PersonalData": MessageLookupByLibrary.simpleMessage("Personal Data"),
+    "PersonalInformation": MessageLookupByLibrary.simpleMessage(
+      "Personal Information",
+    ),
+    "PhoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "Profile": MessageLookupByLibrary.simpleMessage("Profile"),
+    "ProfilePicture": MessageLookupByLibrary.simpleMessage("Profile Picture"),
+    "Progress": MessageLookupByLibrary.simpleMessage("Progress"),
+    "Questionnaire": MessageLookupByLibrary.simpleMessage("Questionnaire"),
+    "QuizInstructions": MessageLookupByLibrary.simpleMessage(
+      "Quiz Instructions",
+    ),
+    "Quizzes": MessageLookupByLibrary.simpleMessage("Quizzes"),
+    "Reenterpassword": MessageLookupByLibrary.simpleMessage(
+      "Re-enter password",
+    ),
+    "Reenteryournewpassword": MessageLookupByLibrary.simpleMessage(
+      "Re-enter your new password",
+    ),
+    "Religion": MessageLookupByLibrary.simpleMessage("Religion"),
+    "Rememberme": MessageLookupByLibrary.simpleMessage("Remember me?"),
+    "ResendCode": MessageLookupByLibrary.simpleMessage("Resend Code"),
+    "ResetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
+    "Save": MessageLookupByLibrary.simpleMessage("Save"),
+    "SaveChanges": MessageLookupByLibrary.simpleMessage("Save Changes"),
+    "Schedules": MessageLookupByLibrary.simpleMessage("Schedules"),
+    "SendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
+    "SendResetLink": MessageLookupByLibrary.simpleMessage("Send Reset Link"),
+    "Services": MessageLookupByLibrary.simpleMessage("Services"),
+    "Short": MessageLookupByLibrary.simpleMessage("Short"),
+    "Signup": MessageLookupByLibrary.simpleMessage("Sign up"),
+    "Skip": MessageLookupByLibrary.simpleMessage("Skip"),
+    "SmartSummaries": MessageLookupByLibrary.simpleMessage("Smart Summaries"),
+    "Specialization": MessageLookupByLibrary.simpleMessage("Specialization"),
+    "StartQuiz": MessageLookupByLibrary.simpleMessage("Start Quiz"),
+    "StudentHospital": MessageLookupByLibrary.simpleMessage("Student Hospital"),
+    "StudentID": MessageLookupByLibrary.simpleMessage("Student ID"),
+    "StudentServices": MessageLookupByLibrary.simpleMessage("Student Services"),
+    "StudentServicesPortal": MessageLookupByLibrary.simpleMessage(
+      "Student Services Portal",
+    ),
+    "SummaryLength": MessageLookupByLibrary.simpleMessage("Summary Length:"),
+    "The4DigitCodesenttoyouremail": MessageLookupByLibrary.simpleMessage(
+      "The 4 Digit Code sent to your email",
+    ),
+    "Timelimitis30minutes": MessageLookupByLibrary.simpleMessage(
+      "Time limit is 30 minutes",
+    ),
+    "TotalPoints": MessageLookupByLibrary.simpleMessage("Total Points"),
+    "TotalQuestions": MessageLookupByLibrary.simpleMessage("Total Questions"),
+    "TrackYour": MessageLookupByLibrary.simpleMessage("Track Your"),
+    "Typeyourquestionhere": MessageLookupByLibrary.simpleMessage(
+      "Type your question here...",
+    ),
+    "UNIVERSITYPORTAL": MessageLookupByLibrary.simpleMessage(
+      "UNIVERSITY PORTAL",
+    ),
+    "UniversityMail": MessageLookupByLibrary.simpleMessage("University Mail"),
+    "UseAItoolstohelp": MessageLookupByLibrary.simpleMessage(
+      "Use AI tools to help you study, summarize lessons, and answer your academic questions instantly.",
+    ),
+    "Username": MessageLookupByLibrary.simpleMessage("Username"),
+    "VaccineData": MessageLookupByLibrary.simpleMessage("Vaccine Data"),
+    "Verify": MessageLookupByLibrary.simpleMessage("Verify"),
+    "Welcometo": MessageLookupByLibrary.simpleMessage("Welcome to"),
+    "WelcometoStudentPortal": MessageLookupByLibrary.simpleMessage(
+      "Welcome to Student Portal",
+    ),
+    "WelcometotheSmartQuiz": MessageLookupByLibrary.simpleMessage(
+      "Welcome to the Smart Quiz",
+    ),
+    "WorkPlace": MessageLookupByLibrary.simpleMessage("Work Place"),
+    "Youcannotpausethequizonceitstarts": MessageLookupByLibrary.simpleMessage(
+      "You cannot pause the quiz once it starts.",
+    ),
+    "YourNewPasswordhasbeenSavedSuccessfuly":
+        MessageLookupByLibrary.simpleMessage(
+          "Your New Password has been Saved Successfully",
+        ),
+    "Yoursmartacademic": MessageLookupByLibrary.simpleMessage(
+      "Your smart academic hub for managing your university life. Access everything you need in one place.",
+    ),
+    "points": MessageLookupByLibrary.simpleMessage("points"),
+    "verifytheCode": MessageLookupByLibrary.simpleMessage("Verify the Code"),
+  };
+}
