@@ -1,8 +1,8 @@
 import 'package:edu_hub/Models/onboarding_page_model.dart';
-import 'package:edu_hub/core/helpers.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 

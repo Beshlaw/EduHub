@@ -2,9 +2,9 @@ import 'package:edu_hub/presentation/forgot_password/widgets/forget_password_for
 import 'package:edu_hub/presentation/forgot_password/widgets/login_back_button.dart';
 import 'package:edu_hub/presentation/login/widgets/accoun_question.dart';
 import 'package:edu_hub/presentation/login/widgets/auth_container.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/presentation/resources/routes_manger.dart';
 import 'package:edu_hub/presentation/signup/signup_screen.dart';
 import 'package:flutter/material.dart';

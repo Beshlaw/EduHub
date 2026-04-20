@@ -1,6 +1,6 @@
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/shadows.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/constants/shadows.dart';
 import 'package:flutter/material.dart';
 
 class AuthContainer extends StatelessWidget {

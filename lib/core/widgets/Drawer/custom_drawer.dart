@@ -1,11 +1,11 @@
 import 'package:edu_hub/Models/ai_services_model.dart';
 import 'package:edu_hub/Models/student_services_model.dart';
-import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/presentation/home/widgets/home_icon_box.dart';
 import 'package:edu_hub/presentation/profile/profile_screen.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/presentation/resources/routes_manger.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';

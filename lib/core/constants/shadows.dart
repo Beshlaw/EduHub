@@ -1,4 +1,4 @@
-import 'package:edu_hub/presentation/resources/colors.dart';
+import 'package:edu_hub/core/constants/colors.dart';
 import 'package:flutter/material.dart';
 
 List<BoxShadow> kSmallShadow = [

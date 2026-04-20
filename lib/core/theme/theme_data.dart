@@ -1,6 +1,6 @@
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
-import 'package:edu_hub/presentation/resources/font_manger.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
+import 'package:edu_hub/core/theme/font_manger.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

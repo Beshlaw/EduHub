@@ -1,7 +1,7 @@
 import 'package:edu_hub/Models/ai_services_model.dart';
-import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/presentation/home/widgets/ai_container.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:flutter/cupertino.dart';
 
 class AiGrid extends StatelessWidget {

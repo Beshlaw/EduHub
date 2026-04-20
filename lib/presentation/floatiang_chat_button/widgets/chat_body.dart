@@ -1,10 +1,10 @@
 import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
 import 'package:edu_hub/presentation/floatiang_chat_button/widgets/send_message_row.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/presentation/resources/routes_manger.dart';
-import 'package:edu_hub/presentation/resources/shadows.dart';
+import 'package:edu_hub/core/constants/shadows.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';

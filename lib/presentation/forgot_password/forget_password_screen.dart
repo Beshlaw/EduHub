@@ -4,8 +4,8 @@ import 'package:edu_hub/presentation/forgot_password/widgets/new_password_form.d
 import 'package:edu_hub/presentation/forgot_password/widgets/otp_form.dart';
 import 'package:edu_hub/presentation/login/widgets/auth_header.dart';
 import 'package:edu_hub/presentation/login/widgets/language_floating_button.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:flutter/material.dart';
 
 class ForgetPasswordScreen extends StatefulWidget {

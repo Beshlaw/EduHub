@@ -3,7 +3,7 @@ import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart'
 import 'package:edu_hub/presentation/profile/widgets/password_settings_page.dart';
 import 'package:edu_hub/presentation/profile/widgets/personal_information_page.dart';
 import 'package:edu_hub/presentation/profile/widgets/profile_page_selectors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:flutter/material.dart';
 
 class ProfileScreen extends StatefulWidget {

@@ -1,5 +1,5 @@
 import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
-import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/generated/l10n.dart';
 import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
 import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
@@ -10,8 +10,8 @@ import 'package:edu_hub/presentation/onboarding/onboarding_screen.dart';
 import 'package:edu_hub/presentation/profile/profile_screen.dart';
 import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
 import 'package:edu_hub/presentation/quizzes/screen/quizzes_questions_screen.dart';
-import 'package:edu_hub/presentation/resources/images_provider.dart';
-import 'package:edu_hub/presentation/resources/theme_data.dart';
+import 'package:edu_hub/core/constants/images_provider.dart';
+import 'package:edu_hub/core/theme/theme_data.dart';
 import 'package:edu_hub/presentation/signup/signup_screen.dart';
 import 'package:edu_hub/presentation/smart_summaries/smart_summaries_screen.dart';
 import 'package:edu_hub/presentation/splash/splash_screen.dart';

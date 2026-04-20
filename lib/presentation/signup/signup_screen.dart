@@ -1,8 +1,8 @@
 import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/presentation/login/widgets/auth_header.dart';
 import 'package:edu_hub/presentation/login/widgets/language_floating_button.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/presentation/signup/widgets/signup_body_builder.dart';
 import 'package:edu_hub/presentation/signup/widgets/signup_indicator.dart';
 import 'package:flutter/material.dart';

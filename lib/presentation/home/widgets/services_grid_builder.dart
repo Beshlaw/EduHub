@@ -1,6 +1,6 @@
 import 'package:edu_hub/Models/student_services_model.dart';
 import 'package:edu_hub/presentation/home/widgets/student_service_container.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:flutter/cupertino.dart';
 
 class ServicesGridBuilder extends StatelessWidget {

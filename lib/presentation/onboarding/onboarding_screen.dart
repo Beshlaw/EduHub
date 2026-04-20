@@ -1,8 +1,8 @@
-import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/presentation/onboarding/widgets/onboarding_footer.dart';
 import 'package:edu_hub/presentation/onboarding/widgets/onboarding_header.dart';
 import 'package:edu_hub/presentation/onboarding/widgets/onboarding_page.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 

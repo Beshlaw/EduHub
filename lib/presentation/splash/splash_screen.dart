@@ -1,5 +1,5 @@
 import 'package:edu_hub/presentation/onboarding/onboarding_screen.dart';
-import 'package:edu_hub/presentation/resources/images_provider.dart';
+import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/presentation/resources/routes_manger.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

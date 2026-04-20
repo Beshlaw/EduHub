@@ -1,11 +1,11 @@
 import 'package:edu_hub/Models/onboarding_page_model.dart';
-import 'package:edu_hub/core/helpers.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/presentation/login/login_screen.dart';
 import 'package:edu_hub/presentation/login/widgets/accoun_question.dart';
 import 'package:edu_hub/presentation/onboarding/widgets/small_indicator.dart';
-import 'package:edu_hub/presentation/resources/app_sizes.dart';
-import 'package:edu_hub/presentation/resources/colors.dart';
-import 'package:edu_hub/presentation/resources/extensions.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/presentation/resources/routes_manger.dart';
 import 'package:edu_hub/presentation/signup/signup_screen.dart';
 import 'package:flutter/cupertino.dart';
