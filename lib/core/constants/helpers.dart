@@ -7,7 +7,7 @@ import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
-import 'package:edu_hub/presentation/resources/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manger.dart';
 import 'package:edu_hub/presentation/signup/widgets/signup_guardian_form.dart';
 import 'package:edu_hub/presentation/signup/widgets/signup_password_form.dart';
 import 'package:edu_hub/presentation/signup/widgets/signup_personal_form.dart';

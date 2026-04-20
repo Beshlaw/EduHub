@@ -1,5 +1,6 @@
 import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/core/constants/helpers.dart';
+import 'package:edu_hub/core/routing/app_router.dart';
 import 'package:edu_hub/generated/l10n.dart';
 import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
 import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
@@ -57,24 +58,24 @@ class _MyAppState extends State<MyApp> {
             builder: (context, child) => BlocProvider(
               create: (context) => SignupNavigatorCounterCubit(),
               child: MaterialApp(
-                routes: {
-                  SplashScreen.routeName: (context) => SplashScreen(),
-                  LoginScreen.routeName: (context) => LoginScreen(),
-                  OnboardingScreen.routeName: (context) => OnboardingScreen(),
-                  SignupScreen.routeName: (context) => SignupScreen(),
-                  HomeScreen.routeName: (context) => HomeScreen(),
-                  ProfileScreen.routeName: (context) => ProfileScreen(),
-                  ForgetPasswordScreen.routeName: (context) =>
-                      ForgetPasswordScreen(),
-                  AiAssistantScreen.routeName: (context) => AiAssistantScreen(),
-                  QuizzesScreen.routeName: (context) => QuizzesScreen(),
-                  SmartSummariesScreen.routeName: (context) =>
-                      SmartSummariesScreen(),
-                  AcademicAchievementsScreen.routeName: (context) =>
-                      AcademicAchievementsScreen(),
-                  QuizzesQuestionsScreen.routeName: (context) =>
-                      QuizzesQuestionsScreen(),
-                },
+                // routes: {
+                //   SplashScreen.routeName: (context) => SplashScreen(),
+                //   LoginScreen.routeName: (context) => LoginScreen(),
+                //   OnboardingScreen.routeName: (context) => OnboardingScreen(),
+                //   SignupScreen.routeName: (context) => SignupScreen(),
+                //   HomeScreen.routeName: (context) => HomeScreen(),
+                //   ProfileScreen.routeName: (context) => ProfileScreen(),
+                //   ForgetPasswordScreen.routeName: (context) =>
+                //       ForgetPasswordScreen(),
+                //   AiAssistantScreen.routeName: (context) => AiAssistantScreen(),
+                //   QuizzesScreen.routeName: (context) => QuizzesScreen(),
+                //   SmartSummariesScreen.routeName: (context) =>
+                //       SmartSummariesScreen(),
+                //   AcademicAchievementsScreen.routeName: (context) =>
+                //       AcademicAchievementsScreen(),
+                //   QuizzesQuestionsScreen.routeName: (context) =>
+                //       QuizzesQuestionsScreen(),
+                // },
                 locale: Locale(kLocale),
                 localizationsDelegates: [
                   S.delegate,
@@ -85,6 +86,7 @@ class _MyAppState extends State<MyApp> {
                 supportedLocales: S.delegate.supportedLocales,
                 title: 'EduHub',
                 debugShowCheckedModeBanner: false,
+                onGenerateRoute: AppRouter().generateRoute,
                 theme: getAppTheme(context),
                 initialRoute: SplashScreen.routeName,
               ),
