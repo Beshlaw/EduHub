@@ -2,20 +2,9 @@ import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/core/routing/app_router.dart';
 import 'package:edu_hub/generated/l10n.dart';
-import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
-import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
-import 'package:edu_hub/presentation/forgot_password/forget_password_screen.dart';
-import 'package:edu_hub/presentation/home/home_screen.dart';
-import 'package:edu_hub/presentation/login/login_screen.dart';
-import 'package:edu_hub/presentation/onboarding/onboarding_screen.dart';
-import 'package:edu_hub/presentation/profile/profile_screen.dart';
-import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
-import 'package:edu_hub/presentation/quizzes/screen/quizzes_questions_screen.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/core/theme/theme_data.dart';
-import 'package:edu_hub/presentation/signup/signup_screen.dart';
-import 'package:edu_hub/presentation/smart_summaries/smart_summaries_screen.dart';
-import 'package:edu_hub/presentation/splash/splash_screen.dart';
+import 'package:edu_hub/features/splash/view/pages/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -58,24 +47,6 @@ class _MyAppState extends State<MyApp> {
             builder: (context, child) => BlocProvider(
               create: (context) => SignupNavigatorCounterCubit(),
               child: MaterialApp(
-                // routes: {
-                //   SplashScreen.routeName: (context) => SplashScreen(),
-                //   LoginScreen.routeName: (context) => LoginScreen(),
-                //   OnboardingScreen.routeName: (context) => OnboardingScreen(),
-                //   SignupScreen.routeName: (context) => SignupScreen(),
-                //   HomeScreen.routeName: (context) => HomeScreen(),
-                //   ProfileScreen.routeName: (context) => ProfileScreen(),
-                //   ForgetPasswordScreen.routeName: (context) =>
-                //       ForgetPasswordScreen(),
-                //   AiAssistantScreen.routeName: (context) => AiAssistantScreen(),
-                //   QuizzesScreen.routeName: (context) => QuizzesScreen(),
-                //   SmartSummariesScreen.routeName: (context) =>
-                //       SmartSummariesScreen(),
-                //   AcademicAchievementsScreen.routeName: (context) =>
-                //       AcademicAchievementsScreen(),
-                //   QuizzesQuestionsScreen.routeName: (context) =>
-                //       QuizzesQuestionsScreen(),
-                // },
                 locale: Locale(kLocale),
                 localizationsDelegates: [
                   S.delegate,

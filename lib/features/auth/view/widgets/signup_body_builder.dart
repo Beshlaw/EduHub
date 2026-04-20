@@ -1,0 +1,64 @@
+import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/core/constants/helpers.dart';
+import 'package:edu_hub/features/home/view/pages/home_screen.dart';
+import 'package:edu_hub/features/auth/view/widgets/auth_container.dart';
+import 'package:edu_hub/core/constants/app_sizes.dart';
+import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/core/extensions/text_extensions.dart';
+import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/features/auth/view/widgets/signup_footer.dart';
+import 'package:flutter/cupertino.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:gap/gap.dart';
+
+class SignupBodyBuilder extends StatelessWidget {
+  const SignupBodyBuilder({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocBuilder<SignupNavigatorCounterCubit, int>(
+      builder: (context, state) {
+        return AuthContainer(
+          child: Column(
+            children: [
+              signupPages[state],
+              SignupFooter(
+                onPressed: () {
+                  if (state == signupPages.length - 1) {
+                    RoutesManger.to(context, HomeScreen.routeName);
+                  } else {
+                    context.signupNavigator.nextPage();
+                  }
+                },
+                child: state == signupPages.length - 1
+                    ? Text(
+                        context.text.CreateAccount,
+                        style: context.textTheme.bodyMedium!.copyWith(
+                          color: kFrameBackground,
+                        ),
+                      )
+                    : Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Text(
+                            context.text.NextStep,
+                            style: context.textTheme.bodyMedium!.copyWith(
+                              color: kFrameBackground,
+                            ),
+                          ),
+                          Gap(AppWidths.as8),
+                          Icon(
+                            kLocale == kEngLocale
+                                ? CupertinoIcons.arrow_right
+                                : CupertinoIcons.arrow_left,
+                          ),
+                        ],
+                      ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}

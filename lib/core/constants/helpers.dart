@@ -1,17 +1,17 @@
-import 'package:edu_hub/Models/ai_services_model.dart';
-import 'package:edu_hub/Models/onboarding_page_model.dart';
-import 'package:edu_hub/Models/student_services_model.dart';
-import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
-import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
-import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
+import 'package:edu_hub/features/home/model/ai_services_model.dart';
+import 'package:edu_hub/features/onboarding/model/onboarding_page_model.dart';
+import 'package:edu_hub/features/home/model/student_services_model.dart';
+import 'package:edu_hub/features/academic_achievements/view/pages/academic_achievements_screen.dart';
+import 'package:edu_hub/features/ai_assistant/view/pages/ai_assistant_screen.dart';
+import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/core/routing/routes_manger.dart';
-import 'package:edu_hub/presentation/signup/widgets/signup_guardian_form.dart';
-import 'package:edu_hub/presentation/signup/widgets/signup_password_form.dart';
-import 'package:edu_hub/presentation/signup/widgets/signup_personal_form.dart';
-import 'package:edu_hub/presentation/smart_summaries/smart_summaries_screen.dart';
+import 'package:edu_hub/features/auth/view/widgets/signup_guardian_form.dart';
+import 'package:edu_hub/features/auth/view/widgets/signup_password_form.dart';
+import 'package:edu_hub/features/auth/view/widgets/signup_personal_form.dart';
+import 'package:edu_hub/features/smart_summaries/view/pages/smart_summaries_screen.dart';
 import 'package:flutter/cupertino.dart';
 
 String kLocale = kEngLocale;

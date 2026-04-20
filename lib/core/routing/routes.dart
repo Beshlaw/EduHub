@@ -1,14 +1,14 @@
-import 'package:edu_hub/presentation/academic_achievements/academic_achievements_screen.dart';
-import 'package:edu_hub/presentation/ai_assistant/ai_assistant_screen.dart';
-import 'package:edu_hub/presentation/forgot_password/forget_password_screen.dart';
-import 'package:edu_hub/presentation/home/home_screen.dart';
-import 'package:edu_hub/presentation/login/login_screen.dart';
-import 'package:edu_hub/presentation/onboarding/onboarding_screen.dart';
-import 'package:edu_hub/presentation/profile/profile_screen.dart';
-import 'package:edu_hub/presentation/quizzes/quizzes_screen.dart';
-import 'package:edu_hub/presentation/signup/signup_screen.dart';
-import 'package:edu_hub/presentation/smart_summaries/smart_summaries_screen.dart';
-import 'package:edu_hub/presentation/splash/splash_screen.dart';
+import 'package:edu_hub/features/academic_achievements/view/pages/academic_achievements_screen.dart';
+import 'package:edu_hub/features/ai_assistant/view/pages/ai_assistant_screen.dart';
+import 'package:edu_hub/features/forgot_password/view/pages/forget_password_screen.dart';
+import 'package:edu_hub/features/home/view/pages/home_screen.dart';
+import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
+import 'package:edu_hub/features/onboarding/view/pages/onboarding_screen.dart';
+import 'package:edu_hub/features/profile/view/pages/profile_screen.dart';
+import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
+import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
+import 'package:edu_hub/features/smart_summaries/view/pages/smart_summaries_screen.dart';
+import 'package:edu_hub/features/splash/view/pages/splash_screen.dart';
 import 'package:flutter/material.dart';
 
 class Routes {

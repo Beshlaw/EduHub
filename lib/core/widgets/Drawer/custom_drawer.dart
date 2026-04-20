@@ -1,8 +1,8 @@
-import 'package:edu_hub/Models/ai_services_model.dart';
-import 'package:edu_hub/Models/student_services_model.dart';
+import 'package:edu_hub/features/home/model/ai_services_model.dart';
+import 'package:edu_hub/features/home/model/student_services_model.dart';
 import 'package:edu_hub/core/constants/helpers.dart';
-import 'package:edu_hub/presentation/home/widgets/home_icon_box.dart';
-import 'package:edu_hub/presentation/profile/profile_screen.dart';
+import 'package:edu_hub/core/widgets/home_icon_box.dart';
+import 'package:edu_hub/features/profile/view/pages/profile_screen.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';

@@ -1,5 +1,5 @@
-import 'package:edu_hub/presentation/home/home_screen.dart';
-import 'package:edu_hub/presentation/profile/widgets/button_with_icon.dart';
+import 'package:edu_hub/features/home/view/pages/home_screen.dart';
+import 'package:edu_hub/features/profile/widgets/button_with_icon.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
