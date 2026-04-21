@@ -1,4 +1,4 @@
-import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

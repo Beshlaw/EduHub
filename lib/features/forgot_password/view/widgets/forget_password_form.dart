@@ -1,4 +1,4 @@
-import 'package:edu_hub/features/forgot_password/widgets/login_back_button.dart';
+import 'package:edu_hub/features/forgot_password/view/widgets/login_back_button.dart';
 import 'package:edu_hub/features/auth/view/widgets/accoun_question.dart';
 import 'package:edu_hub/features/auth/view/widgets/auth_container.dart';
 import 'package:edu_hub/core/widgets/label_form_field.dart';

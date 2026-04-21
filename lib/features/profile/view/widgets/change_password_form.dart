@@ -1,6 +1,6 @@
 import 'package:edu_hub/core/widgets/label_form_field.dart';
 import 'package:edu_hub/core/widgets/password_text_form_field.dart';
-import 'package:edu_hub/features/profile/widgets/container_big_shadow.dart';
+import 'package:edu_hub/core/widgets/container_big_shadow.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';

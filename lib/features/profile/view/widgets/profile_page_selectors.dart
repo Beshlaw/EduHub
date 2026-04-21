@@ -1,4 +1,4 @@
-import 'package:edu_hub/features/profile/widgets/profile_switch_button.dart';
+import 'package:edu_hub/features/profile/view/widgets/profile_switch_button.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';

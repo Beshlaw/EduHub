@@ -1,5 +1,5 @@
-import 'package:edu_hub/features/profile/widgets/personal_information_form.dart';
-import 'package:edu_hub/features/profile/widgets/profile_picture_container.dart';
+import 'package:edu_hub/features/profile/view/widgets/personal_information_form.dart';
+import 'package:edu_hub/features/profile/view/widgets/profile_picture_container.dart';
 import 'package:flutter/cupertino.dart';
 
 class PersonalInformationPage extends StatelessWidget {

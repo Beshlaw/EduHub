@@ -1,8 +1,8 @@
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
-import 'package:edu_hub/features/profile/widgets/password_settings_page.dart';
-import 'package:edu_hub/features/profile/widgets/personal_information_page.dart';
-import 'package:edu_hub/features/profile/widgets/profile_page_selectors.dart';
+import 'package:edu_hub/features/profile/view/widgets/change_password_form.dart';
+import 'package:edu_hub/features/profile/view/widgets/personal_information_page.dart';
+import 'package:edu_hub/features/profile/view/widgets/profile_page_selectors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:flutter/material.dart';
 
@@ -15,7 +15,7 @@ class ProfileScreen extends StatefulWidget {
 
 class _ProfileScreenState extends State<ProfileScreen> {
   int activePage = 0;
-  List<Widget> pages = [PersonalInformationPage(), PasswordSettingsPage()];
+  List<Widget> pages = [PersonalInformationPage(), ChangePasswordForm()];
   void switchPage(int index) {
     setState(() {
       activePage = index;

@@ -1,7 +1,7 @@
-import 'package:edu_hub/features/forgot_password/widgets/alert_dailog.dart';
-import 'package:edu_hub/features/forgot_password/widgets/forget_password_form.dart';
-import 'package:edu_hub/features/forgot_password/widgets/new_password_form.dart';
-import 'package:edu_hub/features/forgot_password/widgets/otp_form.dart';
+import 'package:edu_hub/core/widgets/alert_dailog.dart';
+import 'package:edu_hub/features/forgot_password/view/widgets/forget_password_form.dart';
+import 'package:edu_hub/features/forgot_password/view/widgets/new_password_form.dart';
+import 'package:edu_hub/features/forgot_password/view/widgets/otp_form.dart';
 import 'package:edu_hub/features/auth/view/widgets/auth_header.dart';
 import 'package:edu_hub/core/widgets/language_floating_button.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';

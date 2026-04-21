@@ -1,4 +1,4 @@
-import 'package:edu_hub/core/cubits/cubit/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/features/home/view/pages/home_screen.dart';
 import 'package:edu_hub/features/auth/view/widgets/auth_container.dart';

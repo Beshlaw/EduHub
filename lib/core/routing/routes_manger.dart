@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:flutter/material.dart';
 
 class RoutesManger {
@@ -15,7 +17,8 @@ class RoutesManger {
 
   static void backReplace(BuildContext context, String routeName) {
     Navigator.popUntil(context, (route) {
-      return route.settings.name == routeName;
+      log('backReplace: $routeName,$route');
+      return route.settings.name == routeName || route.isFirst;
     });
   }
 }

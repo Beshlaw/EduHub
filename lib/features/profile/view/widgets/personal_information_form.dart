@@ -1,8 +1,8 @@
 import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
 import 'package:edu_hub/core/widgets/label_form_field.dart';
-import 'package:edu_hub/features/profile/widgets/container_big_shadow.dart';
-import 'package:edu_hub/features/profile/widgets/logout_button.dart';
-import 'package:edu_hub/features/profile/widgets/warning_dailog.dart';
+import 'package:edu_hub/core/widgets/container_big_shadow.dart';
+import 'package:edu_hub/features/profile/view/widgets/logout_button.dart';
+import 'package:edu_hub/core/widgets/warning_dailog.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
