@@ -1,17 +1,22 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/widgets/all_contianer_big_shadow.dart';
+import 'package:edu_hub/core/widgets/all_container_big_shadow.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/timer.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
 class QuizzesQuestionsHeader extends StatelessWidget {
-  const QuizzesQuestionsHeader({super.key});
-
+  const QuizzesQuestionsHeader({
+    super.key,
+    required this.indexLength,
+    required this.currentIndex,
+  });
+  final int indexLength;
+  final int currentIndex;
   @override
   Widget build(BuildContext context) {
-    return AllContianerBigShadow(
+    return AllContainerBigShadow(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -56,17 +61,17 @@ class QuizzesQuestionsHeader extends StatelessWidget {
                 style: context.textTheme.labelSmall!.copyWith(color: kBodyText),
               ),
               Text(
-                '1/5',
+                '${currentIndex + 1} / $indexLength',
                 style: context.textTheme.labelLarge!.copyWith(color: kBodyText),
               ),
             ],
           ),
           Gap(AppPadding.as12),
           LinearProgressIndicator(
-            value: 1 / 5,
+            value: (currentIndex + 1) / indexLength,
             backgroundColor: kLightGray,
             color: kPrimaryColor,
-            minHeight: AppHights.as8,
+            minHeight: AppHeights.as8,
             borderRadius: BorderRadius.circular(999),
           ),
         ],

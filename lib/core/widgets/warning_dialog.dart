@@ -1,14 +1,14 @@
-import 'package:edu_hub/core/widgets/dailog_shape.dart';
+import 'package:edu_hub/core/widgets/dialog_shape.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';
 
-class WarningDailog extends StatelessWidget {
-  const WarningDailog({
+class WarningDialog extends StatelessWidget {
+  const WarningDialog({
     super.key,
     required this.img,
     required this.isBlue,
@@ -24,9 +24,9 @@ class WarningDailog extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return DailogShape(
+    return DialogShape(
       child: SizedBox(
-        height: AppHights.as370,
+        height: AppHeights.as370,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -63,10 +63,10 @@ class WarningDailog extends StatelessWidget {
                     ),
                   ),
                 ),
-                Gap(AppHights.as16),
+                Gap(AppHeights.as16),
                 ElevatedButton(
                   onPressed: () {
-                    RoutesManger.back(context);
+                    RoutesManager.back(context);
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.transparent,

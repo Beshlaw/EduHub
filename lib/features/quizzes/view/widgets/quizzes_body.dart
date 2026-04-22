@@ -2,9 +2,9 @@ import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/core/widgets/instruction_card.dart';
-import 'package:edu_hub/core/widgets/warning_dailog.dart';
+import 'package:edu_hub/core/widgets/warning_dialog.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_questions_screen.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/quizzes_footer.dart';
 import 'package:flutter/material.dart';
@@ -69,9 +69,9 @@ class QuizzesBody extends StatelessWidget {
             onPressed: () {
               showDialog(
                 context: context,
-                builder: (context) => WarningDailog(
+                builder: (context) => WarningDialog(
                   onPressed: () {
-                    RoutesManger.toReplace(
+                    RoutesManager.toReplace(
                       context,
                       QuizzesQuestionsScreen.routeName,
                     );
@@ -96,7 +96,7 @@ class QuizzesBody extends StatelessWidget {
                 Icon(
                   Icons.arrow_forward_ios_rounded,
                   color: kWhite,
-                  size: AppHights.as16,
+                  size: AppHeights.as16,
                 ),
               ],
             ),

@@ -14,7 +14,7 @@ class ChangePasswordForm extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ContainerBigShadow(
-      isStrocked: true,
+      isStroked: true,
       child: Form(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -23,7 +23,7 @@ class ChangePasswordForm extends StatelessWidget {
               context.text.ChangePassword,
               style: context.textTheme.titleLarge!.copyWith(color: kTitleText),
             ),
-            Gap(AppHights.as32),
+            Gap(AppHeights.as32),
             LabelFormField(
               label: context.text.CurrentPassword,
               formField: PasswordTextFormField(

@@ -17,7 +17,7 @@ class AiGrid extends StatelessWidget {
         crossAxisCount: 2,
         crossAxisSpacing: AppPadding.as16,
         mainAxisSpacing: AppPadding.as16,
-        childAspectRatio: AppWidths.as183 / AppHights.as122,
+        childAspectRatio: AppWidths.as183 / AppHeights.as122,
       ),
       children: List.generate(
         services.length,

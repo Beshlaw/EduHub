@@ -1,6 +1,6 @@
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
-import 'package:edu_hub/core/widgets/floatiang_chat_button/chat_body.dart';
+import 'package:edu_hub/core/widgets/floating_chat_button/chat_body.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';

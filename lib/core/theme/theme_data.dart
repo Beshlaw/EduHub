@@ -1,6 +1,6 @@
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/theme/font_manger.dart';
+import 'package:edu_hub/core/theme/font_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -14,15 +14,15 @@ ThemeData getAppTheme(BuildContext context) {
       shadowColor: kBlack,
     ),
     textTheme: TextTheme(
-      headlineLarge: StyleManger.getBoldStyle(FontSizeManger.s24),
-      titleLarge: StyleManger.getBoldStyle(FontSizeManger.s20),
-      bodyMedium: StyleManger.getSemiBoldStyle(FontSizeManger.s16),
-      bodySmall: StyleManger.getRegularStyle(FontSizeManger.s16),
-      displayLarge: StyleManger.getBoldStyle(FontSizeManger.s14),
-      displayMedium: StyleManger.getSemiBoldStyle(FontSizeManger.s14),
-      displaySmall: StyleManger.getRegularStyle(FontSizeManger.s14),
-      labelLarge: StyleManger.getBoldStyle(FontSizeManger.s12),
-      labelSmall: StyleManger.getRegularStyle(FontSizeManger.s12),
+      headlineLarge: StyleManager.getBoldStyle(FontSizeManager.s24),
+      titleLarge: StyleManager.getBoldStyle(FontSizeManager.s20),
+      bodyMedium: StyleManager.getSemiBoldStyle(FontSizeManager.s16),
+      bodySmall: StyleManager.getRegularStyle(FontSizeManager.s16),
+      displayLarge: StyleManager.getBoldStyle(FontSizeManager.s14),
+      displayMedium: StyleManager.getSemiBoldStyle(FontSizeManager.s14),
+      displaySmall: StyleManager.getRegularStyle(FontSizeManager.s14),
+      labelLarge: StyleManager.getBoldStyle(FontSizeManager.s12),
+      labelSmall: StyleManager.getRegularStyle(FontSizeManager.s12),
     ),
     floatingActionButtonTheme: FloatingActionButtonThemeData(
       iconSize: 32.w,
@@ -33,7 +33,7 @@ ThemeData getAppTheme(BuildContext context) {
     inputDecorationTheme: InputDecorationTheme(
       prefixIconColor: kDescription,
       suffixIconColor: kDescription,
-      hintStyle: StyleManger.getRegularStyle(FontSizeManger.s14),
+      hintStyle: StyleManager.getRegularStyle(FontSizeManager.s14),
       fillColor: kFrameBackground,
       filled: true,
       border: OutlineInputBorder(

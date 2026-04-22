@@ -1,16 +1,16 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/widgets/all_contianer_big_shadow.dart';
-import 'package:edu_hub/core/widgets/number_contianer.dart';
+import 'package:edu_hub/core/widgets/all_container_big_shadow.dart';
+import 'package:edu_hub/core/widgets/number_container.dart';
 import 'package:edu_hub/core/widgets/small_container_light_color.dart';
 import 'package:edu_hub/features/quizzes/model/question_model.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/custom_radio_list_tile.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
-class QuestionContianer extends StatelessWidget {
-  const QuestionContianer({
+class QuestionContainer extends StatelessWidget {
+  const QuestionContainer({
     super.key,
     required this.question,
     required this.index,
@@ -19,7 +19,7 @@ class QuestionContianer extends StatelessWidget {
   final int index;
   @override
   Widget build(BuildContext context) {
-    return AllContianerBigShadow(
+    return AllContainerBigShadow(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -72,7 +72,7 @@ class QuestionContianer extends StatelessWidget {
                   child: Column(
                     children: [
                       SizedBox(
-                        height: AppHights.as242,
+                        height: AppHeights.as242,
                         child: TextField(
                           expands: true,
                           textAlignVertical: TextAlignVertical.top,

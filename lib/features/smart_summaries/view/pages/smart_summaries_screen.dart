@@ -1,7 +1,7 @@
 import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
-import 'package:edu_hub/core/widgets/floatiang_chat_button/floatiang_chat_button.dart';
+import 'package:edu_hub/core/widgets/floating_chat_button/floating_chat_button.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
@@ -30,7 +30,7 @@ class SmartSummariesScreen extends StatelessWidget {
                 ),
                 Gap(AppPadding.as12),
                 CoursesContainer(),
-                Gap(AppHights.as16),
+                Gap(AppHeights.as16),
                 SectionCounter(
                   withNum: true,
                   sectionNumber: '2',
@@ -38,15 +38,15 @@ class SmartSummariesScreen extends StatelessWidget {
                 ),
                 Gap(AppPadding.as12),
                 CoursesContainer(),
-                Gap(AppHights.as16),
+                Gap(AppHeights.as16),
                 SectionCounter(
                   withNum: false,
                   sectionNumber: '3',
                   title: context.text.SummaryLength,
                 ),
                 Gap(AppPadding.as12),
-                SummaryLenghtRow(itemList: getSummaryLenths(context)),
-                Gap(AppHights.as16),
+                SummaryLengthRow(itemList: getSummaryLengths(context)),
+                Gap(AppHeights.as16),
                 ElevatedButton(
                   onPressed: () {},
                   child: Text(
@@ -56,7 +56,7 @@ class SmartSummariesScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                Gap(AppHights.as48),
+                Gap(AppHeights.as48),
               ],
             ),
             FloatingChatButton(),
@@ -67,24 +67,23 @@ class SmartSummariesScreen extends StatelessWidget {
   }
 }
 
-class SummaryLenghtRow extends StatefulWidget {
-  const SummaryLenghtRow({super.key, required this.itemList});
+class SummaryLengthRow extends StatefulWidget {
+  const SummaryLengthRow({super.key, required this.itemList});
   final List itemList;
 
   @override
-  State<SummaryLenghtRow> createState() => _SummaryLenghtRowState();
+  State<SummaryLengthRow> createState() => _SummaryLengthRowState();
 }
 
-class _SummaryLenghtRowState extends State<SummaryLenghtRow> {
+class _SummaryLengthRowState extends State<SummaryLengthRow> {
   int selectedItem = 0;
-  @override
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: List.generate(
         widget.itemList.length,
-        (index) => SummaryLenghtItem(
+        (index) => SummaryLengthItem(
           isSelected: selectedItem == index,
           title: widget.itemList[index],
           onTap: () {
@@ -98,8 +97,8 @@ class _SummaryLenghtRowState extends State<SummaryLenghtRow> {
   }
 }
 
-class SummaryLenghtItem extends StatelessWidget {
-  const SummaryLenghtItem({
+class SummaryLengthItem extends StatelessWidget {
+  const SummaryLengthItem({
     super.key,
     required this.isSelected,
     required this.title,
@@ -114,7 +113,7 @@ class SummaryLenghtItem extends StatelessWidget {
       onTap: onTap,
       child: AnimatedContainer(
         duration: Duration(milliseconds: 300),
-        height: AppHights.as36,
+        height: AppHeights.as36,
         width: AppWidths.as104,
         decoration: BoxDecoration(
           color: isSelected ? kPrimaryColor : kGrey,
@@ -139,7 +138,7 @@ class CoursesContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: AppHights.as242,
+      height: AppHeights.as242,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(AppRadius.as16),
         border: Border.all(color: kLightGray),

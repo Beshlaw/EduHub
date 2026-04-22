@@ -7,10 +7,10 @@ class ContainerBigShadow extends StatelessWidget {
   const ContainerBigShadow({
     super.key,
     required this.child,
-    required this.isStrocked,
+    required this.isStroked,
   });
   final Widget child;
-  final bool isStrocked;
+  final bool isStroked;
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -20,7 +20,7 @@ class ContainerBigShadow extends StatelessWidget {
       ),
       padding: EdgeInsets.all(AppPadding.as16),
       decoration: BoxDecoration(
-        border: isStrocked ? Border.all(color: kDescription) : null,
+        border: isStroked ? Border.all(color: kDescription) : null,
         borderRadius: BorderRadius.circular(AppRadius.as16),
         boxShadow: kBigShadow,
         color: kWhite,

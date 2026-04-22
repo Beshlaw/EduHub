@@ -12,7 +12,7 @@ class ProfilePictureContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ContainerBigShadow(
-      isStrocked: false,
+      isStroked: false,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -20,7 +20,7 @@ class ProfilePictureContainer extends StatelessWidget {
             context.text.ProfilePicture,
             style: context.textTheme.titleLarge!.copyWith(color: kTitleText),
           ),
-          Gap(AppHights.as20),
+          Gap(AppHeights.as20),
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -35,7 +35,7 @@ class ProfilePictureContainer extends StatelessWidget {
                     ),
                     child: Icon(
                       CupertinoIcons.person,
-                      size: AppHights.as48,
+                      size: AppHeights.as48,
                       color: kDescription,
                     ),
                   ),
@@ -51,7 +51,7 @@ class ProfilePictureContainer extends StatelessWidget {
                       ),
                       child: Icon(
                         CupertinoIcons.camera,
-                        size: AppHights.as16,
+                        size: AppHeights.as16,
                         color: kWhite,
                       ),
                     ),

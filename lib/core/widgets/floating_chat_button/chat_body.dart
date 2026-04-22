@@ -3,7 +3,7 @@ import 'package:edu_hub/core/widgets/send_message_row.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/core/constants/shadows.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -64,10 +64,10 @@ class Chats extends StatelessWidget {
                   bottomLeft: Radius.circular(AppRadius.as16),
                   bottomRight: Radius.circular(AppRadius.as16),
                 ),
-                boxShadow: klightShadow,
+                boxShadow: kLightShadow,
               ),
               padding: EdgeInsets.symmetric(
-                vertical: AppHights.as16,
+                vertical: AppHeights.as16,
                 horizontal: AppWidths.as12,
               ),
               child: Text(
@@ -104,7 +104,7 @@ class ChatHeader extends StatelessWidget {
                 child: Icon(
                   CupertinoIcons.sparkles,
                   color: kPrimaryColor,
-                  size: AppHights.as20,
+                  size: AppHeights.as20,
                 ),
               ),
               Gap(AppWidths.as12),
@@ -135,7 +135,7 @@ class ChatHeader extends StatelessWidget {
                   children: [
                     InkWell(
                       onTap: () {
-                        RoutesManger.toReplace(
+                        RoutesManager.toReplace(
                           context,
                           AiAssistantScreen.routeName,
                         );

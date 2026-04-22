@@ -8,7 +8,7 @@ import 'package:edu_hub/features/auth/view/widgets/remember_me_box.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -52,7 +52,7 @@ class LoginForm extends StatelessWidget {
                 TextButton(
                   style: TextButton.styleFrom(overlayColor: kPrimaryColor),
                   onPressed: () {
-                    RoutesManger.to(context, ForgetPasswordScreen.routeName);
+                    RoutesManager.to(context, ForgetPasswordScreen.routeName);
                   },
                   child: Text(
                     context.text.Forgotpasswordq,
@@ -65,7 +65,7 @@ class LoginForm extends StatelessWidget {
             ),
             ElevatedButton(
               onPressed: () {
-                RoutesManger.toReplace(context, HomeScreen.routeName);
+                RoutesManager.toReplace(context, HomeScreen.routeName);
               },
               child: Text(
                 context.text.Login,
@@ -77,7 +77,7 @@ class LoginForm extends StatelessWidget {
             Gap(AppPadding.as24),
             AccountQuestion(
               onPressed: () {
-                RoutesManger.to(context, SignupScreen.routeName);
+                RoutesManager.to(context, SignupScreen.routeName);
               },
               question: context.text.Donthaveanaccount,
               answer: context.text.Signup,

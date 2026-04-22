@@ -6,7 +6,7 @@ import 'package:edu_hub/core/widgets/password_text_form_field.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
@@ -37,7 +37,7 @@ class NewPasswordForm extends StatelessWidget {
                     hintText: context.text.Enterpassword,
                   ),
                 ),
-                Gap(AppHights.as16),
+                Gap(AppHeights.as16),
                 LabelFormField(
                   label: context.text.ConfirmPassword,
                   formField: PasswordTextFormField(
@@ -57,7 +57,7 @@ class NewPasswordForm extends StatelessWidget {
             ),
             AccountQuestion(
               onPressed: () {
-                RoutesManger.to(context, SignupScreen.routeName);
+                RoutesManager.to(context, SignupScreen.routeName);
               },
               question: context.text.Donthaveanaccount,
               answer: context.text.Signup,

@@ -5,7 +5,7 @@ import 'package:edu_hub/features/auth/view/widgets/auth_container.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -50,7 +50,7 @@ class OTPForm extends StatelessWidget {
           ),
           AccountQuestion(
             onPressed: () {
-              RoutesManger.to(context, SignupScreen.routeName);
+              RoutesManager.to(context, SignupScreen.routeName);
             },
             question: context.text.Donthaveanaccount,
             answer: context.text.Signup,
@@ -68,7 +68,7 @@ class OTPFormItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return SizedBox(
       width: AppWidths.as64,
-      height: AppHights.as68,
+      height: AppHeights.as68,
       child: TextFormField(
         onChanged: (value) => {
           if (value.length == 1) {FocusScope.of(context).nextFocus()},

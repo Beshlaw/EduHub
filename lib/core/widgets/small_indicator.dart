@@ -13,7 +13,7 @@ class KSmallIndicator extends StatelessWidget {
         borderRadius: BorderRadius.circular(99),
         color: isSelected ? kPrimaryColor : kGrey,
       ),
-      height: AppHights.as8,
+      height: AppHeights.as8,
       width: isSelected ? AppWidths.as32 : AppWidths.as8,
     );
   }

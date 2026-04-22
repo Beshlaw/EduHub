@@ -1,15 +1,17 @@
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
-import 'package:edu_hub/core/widgets/all_contianer_big_shadow.dart';
+import 'package:edu_hub/core/widgets/all_container_big_shadow.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/widgets/number_contianer.dart';
+import 'package:edu_hub/core/widgets/number_container.dart';
 import 'package:edu_hub/features/quizzes/model/question_model.dart';
-import 'package:edu_hub/features/quizzes/view/widgets/question_contianer.dart';
+import 'package:edu_hub/features/quizzes/view/widgets/question_container.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/quizzes_questions_header.dart';
+import 'package:edu_hub/features/quizzes/viewmodel/timer/cubit/timer_cubit.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class QuizzesQuestionsScreen extends StatefulWidget {
@@ -23,9 +25,19 @@ class QuizzesQuestionsScreen extends StatefulWidget {
 class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
   PageController controller = PageController();
   int currentPage = 0;
+  late TimerCubit timerCubit;
+
+  @override
+  void initState() {
+    timerCubit = context.read<TimerCubit>();
+    timerCubit.startTimer();
+    super.initState();
+  }
+
   @override
   void dispose() {
     controller.dispose();
+    timerCubit.stopTimer();
     super.dispose();
   }
 
@@ -81,7 +93,10 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
       body: SafeArea(
         child: ListView(
           children: [
-            QuizzesQuestionsHeader(),
+            QuizzesQuestionsHeader(
+              indexLength: testQuestions.length,
+              currentIndex: currentPage,
+            ),
             SizedBox(
               height: MediaQuery.of(context).size.height,
               child: PageView(
@@ -94,14 +109,14 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
                 physics: NeverScrollableScrollPhysics(),
                 children: List.generate(
                   testQuestions.length,
-                  (index) => QuestionContianer(
+                  (index) => QuestionContainer(
                     question: testQuestions[index],
                     index: index,
                   ),
                 ),
               ),
             ),
-            AllContianerBigShadow(
+            AllContainerBigShadow(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [

@@ -1,6 +1,6 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/material.dart';
 
 class CloseButton extends StatelessWidget {
@@ -10,7 +10,7 @@ class CloseButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return InkWell(
       onTap: () {
-        RoutesManger.back(context);
+        RoutesManager.back(context);
       },
       child: Container(
         padding: EdgeInsets.all(AppPadding.as4),
@@ -18,7 +18,7 @@ class CloseButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(99),
           color: kDescription,
         ),
-        child: Icon(Icons.close, size: AppHights.as12, color: kWhite),
+        child: Icon(Icons.close, size: AppHeights.as12, color: kWhite),
       ),
     );
   }

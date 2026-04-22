@@ -31,9 +31,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 pageController: pageController,
                 onboardingPages: getOnboardingPages(context),
               ),
-              Gap(AppHights.as32),
+              Gap(AppHeights.as32),
               SizedBox(
-                height: AppHights.as500,
+                height: AppHeights.as500,
                 child: PageView(
                   physics: NeverScrollableScrollPhysics(),
                   onPageChanged: (value) {
@@ -50,7 +50,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   ),
                 ),
               ),
-              Gap(AppHights.as16),
+              Gap(AppHeights.as16),
               OnboardingFooter(
                 currentPage: currentPage,
                 pageController: pageController,

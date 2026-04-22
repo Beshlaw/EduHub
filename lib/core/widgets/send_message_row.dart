@@ -27,7 +27,7 @@ class SendMessageRow extends StatelessWidget {
         Gap(AppWidths.as20),
         SizedBox(
           width: AppWidths.as64,
-          height: AppHights.as48,
+          height: AppHeights.as48,
           child: ElevatedButton(
             onPressed: null,
             child: Icon(CupertinoIcons.paperplane, color: kWhite),

@@ -16,7 +16,7 @@ class AppPadding {
   static double as40 = 40.0.w;
 }
 
-class AppHights {
+class AppHeights {
   static double as4 = 4.0.h;
   static double as6 = 6.0.h;
   static double as8 = 8.0.h;

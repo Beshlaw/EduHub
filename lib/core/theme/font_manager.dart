@@ -3,12 +3,12 @@ import 'package:edu_hub/core/constants/colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class FontFamilyManger {
+class FontFamilyManager {
   static String cairo = 'Cairo';
   static String inter = 'Inter';
 }
 
-class FontWeightManger {
+class FontWeightManager {
   static FontWeight get light => FontWeight.w300;
   static FontWeight get regular => FontWeight.w400;
   static FontWeight get medium => FontWeight.w500;
@@ -16,7 +16,7 @@ class FontWeightManger {
   static FontWeight get bold => FontWeight.w700;
 }
 
-class FontSizeManger {
+class FontSizeManager {
   static double get s12 => 12.0.sp;
   static double get s14 => 14.0.sp;
   static double get s16 => 16.0.sp;
@@ -24,11 +24,11 @@ class FontSizeManger {
   static double get s24 => 24.0.sp;
 }
 
-class StyleManger {
+class StyleManager {
   static TextStyle _getStyle(double fontSize, FontWeight fontWeight) {
     final isEnglish = kLocale == kEngLocale;
     return TextStyle(
-      fontFamily: isEnglish ? FontFamilyManger.inter : FontFamilyManger.cairo,
+      fontFamily: isEnglish ? FontFamilyManager.inter : FontFamilyManager.cairo,
       fontSize: fontSize,
       fontWeight: fontWeight,
       color: kBodyText,
@@ -36,22 +36,22 @@ class StyleManger {
   }
 
   static TextStyle getLightStyle(double fontSize) {
-    return _getStyle(fontSize, FontWeightManger.light);
+    return _getStyle(fontSize, FontWeightManager.light);
   }
 
   static TextStyle getRegularStyle(double fontSize) {
-    return _getStyle(fontSize, FontWeightManger.regular);
+    return _getStyle(fontSize, FontWeightManager.regular);
   }
 
   static TextStyle getMediumStyle(double fontSize) {
-    return _getStyle(fontSize, FontWeightManger.medium);
+    return _getStyle(fontSize, FontWeightManager.medium);
   }
 
   static TextStyle getSemiBoldStyle(double fontSize) {
-    return _getStyle(fontSize, FontWeightManger.semiBold);
+    return _getStyle(fontSize, FontWeightManager.semiBold);
   }
 
   static TextStyle getBoldStyle(double fontSize) {
-    return _getStyle(fontSize, FontWeightManger.bold);
+    return _getStyle(fontSize, FontWeightManager.bold);
   }
 }

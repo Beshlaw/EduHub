@@ -13,7 +13,7 @@ class InsightsGrid extends StatelessWidget {
       shrinkWrap: true,
       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisCount: 2,
-        childAspectRatio: AppWidths.as196 / AppHights.as73,
+        childAspectRatio: AppWidths.as196 / AppHeights.as73,
         mainAxisSpacing: AppPadding.as16,
         crossAxisSpacing: AppPadding.as16,
       ),

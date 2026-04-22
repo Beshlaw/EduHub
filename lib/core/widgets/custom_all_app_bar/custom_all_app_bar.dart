@@ -3,7 +3,7 @@ import 'package:edu_hub/core/widgets/button_with_icon.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -19,7 +19,7 @@ AppBar customAllAppBar(BuildContext context, String title) {
         padding: EdgeInsets.symmetric(horizontal: AppPadding.as16),
         child: ButtonWithIcon(
           onTap: () {
-            RoutesManger.toReplace(context, HomeScreen.routeName);
+            RoutesManager.backReplace(context, HomeScreen.routeName);
           },
           icon: CupertinoIcons.home,
         ),

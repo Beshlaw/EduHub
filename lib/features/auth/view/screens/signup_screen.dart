@@ -29,7 +29,7 @@ class SignupScreen extends StatelessWidget {
                     subHeadline:
                         context.text.Fillinthedetailsbelowtocreateyouraccount,
                   ),
-                  Gap(AppHights.as24),
+                  Gap(AppHeights.as24),
                   BlocBuilder<SignupNavigatorCounterCubit, int>(
                     builder: (context, state) {
                       return SignupIndicator(
@@ -45,7 +45,7 @@ class SignupScreen extends StatelessWidget {
                 ],
               ),
             ),
-            Gap(AppHights.as24),
+            Gap(AppHeights.as24),
             SignupBodyBuilder(),
           ],
         ),

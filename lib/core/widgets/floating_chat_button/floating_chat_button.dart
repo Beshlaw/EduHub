@@ -1,4 +1,4 @@
-import 'package:edu_hub/core/widgets/floatiang_chat_button/chat_body.dart';
+import 'package:edu_hub/core/widgets/floating_chat_button/chat_body.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:flutter/cupertino.dart';
@@ -32,7 +32,7 @@ class _FloatingChatButtonState extends State<FloatingChatButton> {
             secondChild: ClipRRect(
               borderRadius: BorderRadius.circular(AppRadius.as16),
               child: Container(
-                height: AppHights.as500,
+                height: AppHeights.as500,
                 width: double.infinity,
                 decoration: BoxDecoration(color: kFrameBackground),
                 child: ChatBody(
@@ -46,7 +46,7 @@ class _FloatingChatButtonState extends State<FloatingChatButton> {
               ),
             ),
           ),
-          Gap(AppHights.as16),
+          Gap(AppHeights.as16),
           Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [

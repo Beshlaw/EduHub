@@ -5,7 +5,7 @@ import 'package:edu_hub/features/auth/view/widgets/auth_container.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_footer.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -25,7 +25,7 @@ class SignupBodyBuilder extends StatelessWidget {
               SignupFooter(
                 onPressed: () {
                   if (state == signupPages.length - 1) {
-                    RoutesManger.to(context, HomeScreen.routeName);
+                    RoutesManager.to(context, HomeScreen.routeName);
                   } else {
                     context.signupNavigator.nextPage();
                   }

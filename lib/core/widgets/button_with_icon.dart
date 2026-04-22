@@ -16,7 +16,7 @@ class ButtonWithIcon extends StatelessWidget {
           color: kPrimaryColor,
           borderRadius: BorderRadius.circular(AppRadius.as10),
         ),
-        child: Icon(icon, color: kWhite, size: AppHights.as16),
+        child: Icon(icon, color: kWhite, size: AppHeights.as16),
       ),
     );
   }

@@ -5,6 +5,7 @@ import 'package:edu_hub/features/home/view/pages/home_screen.dart';
 import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
 import 'package:edu_hub/features/onboarding/view/pages/onboarding_screen.dart';
 import 'package:edu_hub/features/profile/view/pages/profile_screen.dart';
+import 'package:edu_hub/features/quizzes/view/pages/quizzes_answers_screen.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_questions_screen.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
@@ -27,5 +28,6 @@ class Routes {
     QuizzesScreen.routeName: () => const QuizzesScreen(),
     SmartSummariesScreen.routeName: () => const SmartSummariesScreen(),
     QuizzesQuestionsScreen.routeName: () => const QuizzesQuestionsScreen(),
+    QuizzesAnswersScreen.routeName: () => const QuizzesAnswersScreen(),
   };
 }

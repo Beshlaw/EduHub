@@ -50,7 +50,7 @@ class OnboardingHeader extends StatelessWidget {
             child: Container(
               padding: EdgeInsets.symmetric(
                 horizontal: AppWidths.as20,
-                vertical: AppHights.as10,
+                vertical: AppHeights.as10,
               ),
               decoration: BoxDecoration(
                 color: kGrey,

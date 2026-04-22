@@ -1,6 +1,6 @@
 import 'package:edu_hub/features/onboarding/view/pages/onboarding_screen.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -17,7 +17,7 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     Future.delayed(Duration(seconds: 3)).then(
       (value) => mounted
-          ? RoutesManger.toReplace(context, OnboardingScreen.routeName)
+          ? RoutesManager.toReplace(context, OnboardingScreen.routeName)
           : null,
     );
     super.initState();

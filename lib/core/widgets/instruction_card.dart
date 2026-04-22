@@ -26,7 +26,7 @@ class InstructionCard extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Icon(icon, color: color, size: AppHights.as32),
+          Icon(icon, color: color, size: AppHeights.as32),
           Text(
             title,
             style: context.textTheme.displaySmall!.copyWith(

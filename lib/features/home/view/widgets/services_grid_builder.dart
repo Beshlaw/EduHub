@@ -18,7 +18,7 @@ class ServicesGridBuilder extends StatelessWidget {
         crossAxisCount: 2,
         crossAxisSpacing: AppPadding.as16,
         mainAxisSpacing: AppPadding.as16,
-        childAspectRatio: AppWidths.as183 / AppHights.as100,
+        childAspectRatio: AppWidths.as183 / AppHeights.as100,
       ),
       itemBuilder: (context, index) =>
           StudentServiceContainer(studentServices: studentServices[index]),

@@ -18,7 +18,7 @@ class AuthHeader extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Image.asset(KImagesProvider.kBlackLogo, height: AppHights.as88),
+        Image.asset(KImagesProvider.kBlackLogo, height: AppHeights.as88),
         Text(
           headline,
           style: context.textTheme.headlineLarge!.copyWith(color: kBodyText),

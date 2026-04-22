@@ -16,32 +16,32 @@ class OnboardingPage extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         SvgPicture.asset(object.img, width: AppWidths.as310),
-        Gap(AppHights.as78),
+        Gap(AppHeights.as78),
         Text(
           object.title,
           style: context.textTheme.displayMedium!.copyWith(
             color: kPrimaryColor,
           ),
         ),
-        Gap(AppHights.as16),
+        Gap(AppHeights.as16),
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              '${object.sectTtle1} ',
+              '${object.sectionTitle1} ',
               style: context.textTheme.headlineLarge!.copyWith(
                 color: kBodyText,
               ),
             ),
             Text(
-              object.sectTtle2,
+              object.sectionTitle2,
               style: context.textTheme.headlineLarge!.copyWith(
                 color: kPrimaryColor,
               ),
             ),
           ],
         ),
-        Gap(AppHights.as16),
+        Gap(AppHeights.as16),
         Text(
           object.subTitle,
           textAlign: TextAlign.center,

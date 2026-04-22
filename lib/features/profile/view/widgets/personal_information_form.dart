@@ -2,12 +2,12 @@ import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
 import 'package:edu_hub/core/widgets/label_form_field.dart';
 import 'package:edu_hub/core/widgets/container_big_shadow.dart';
 import 'package:edu_hub/features/profile/view/widgets/logout_button.dart';
-import 'package:edu_hub/core/widgets/warning_dailog.dart';
+import 'package:edu_hub/core/widgets/warning_dialog.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
@@ -18,7 +18,7 @@ class PersonalInformationForm extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ContainerBigShadow(
-      isStrocked: true,
+      isStroked: true,
       child: Form(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -27,7 +27,7 @@ class PersonalInformationForm extends StatelessWidget {
               context.text.PersonalInformation,
               style: context.textTheme.titleLarge!.copyWith(color: kTitleText),
             ),
-            Gap(AppHights.as32),
+            Gap(AppHeights.as32),
             LabelFormField(
               label: context.text.NameinArabic,
               formField: TextFormField(
@@ -119,14 +119,14 @@ class PersonalInformationForm extends StatelessWidget {
                 ],
               ),
             ),
-            Gap(AppHights.as16),
+            Gap(AppHeights.as16),
             LogoutButton(
               onTap: () {
                 showDialog(
                   context: context,
-                  builder: (context) => WarningDailog(
+                  builder: (context) => WarningDialog(
                     onPressed: () {
-                      RoutesManger.toReplace(context, LoginScreen.routeName);
+                      RoutesManager.toReplace(context, LoginScreen.routeName);
                     },
                     img: KImagesProvider.kWarning,
                     isBlue: false,

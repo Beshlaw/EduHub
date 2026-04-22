@@ -1,4 +1,4 @@
-import 'package:edu_hub/core/widgets/alert_dailog.dart';
+import 'package:edu_hub/core/widgets/alert_dialog.dart';
 import 'package:edu_hub/features/forgot_password/view/widgets/forget_password_form.dart';
 import 'package:edu_hub/features/forgot_password/view/widgets/new_password_form.dart';
 import 'package:edu_hub/features/forgot_password/view/widgets/otp_form.dart';
@@ -59,7 +59,7 @@ class _ForgetPasswordScreenState extends State<ForgetPasswordScreen> {
                     onPressed: () {
                       showDialog(
                         context: context,
-                        builder: (context) => KAlertDailog(),
+                        builder: (context) => KAlertDialog(),
                       );
                     },
                   ),

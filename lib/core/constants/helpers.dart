@@ -7,7 +7,7 @@ import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_guardian_form.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_password_form.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_personal_form.dart';
@@ -83,26 +83,6 @@ List<StudentServicesModel> getStudentServicesList(BuildContext context) => [
     color: kServicesColor,
     onTap: () {},
   ),
-  // StudentServices(
-  //   title: context.text.PersonalData,
-  //   icon: CupertinoIcons.person_crop_circle,
-  //   color: kPersonalDataColor,
-  // ),
-  // StudentServices(
-  //   title: context.text.VaccineData,
-  //   icon: CupertinoIcons.heart,
-  //   color: kVaccineDataColor,
-  // ),
-  // StudentServices(
-  //   title: context.text.IDCards,
-  //   icon: CupertinoIcons.creditcard,
-  //   color: kIDCardsColor,
-  // ),
-  // StudentServices(
-  //   title: context.text.Questionnaire,
-  //   icon: CupertinoIcons.question_circle,
-  //   color: kQuestionnaireColor,
-  // ),
 ];
 
 List<OnboardingPageModel> getOnboardingPages(BuildContext context) {
@@ -110,22 +90,22 @@ List<OnboardingPageModel> getOnboardingPages(BuildContext context) {
     OnboardingPageModel(
       img: KImagesProvider.kOnboarding1,
       title: context.text.UNIVERSITYPORTAL,
-      sectTtle1: context.text.Welcometo,
-      sectTtle2: context.text.EduHub,
+      sectionTitle1: context.text.Welcometo,
+      sectionTitle2: context.text.EduHub,
       subTitle: context.text.Yoursmartacademic,
     ),
     OnboardingPageModel(
       img: KImagesProvider.kOnboarding2,
       title: context.text.ANALYTICS,
-      sectTtle1: context.text.TrackYour,
-      sectTtle2: context.text.Progress,
+      sectionTitle1: context.text.TrackYour,
+      sectionTitle2: context.text.Progress,
       subTitle: context.text.Easilyviewyourgrades,
     ),
     OnboardingPageModel(
       img: KImagesProvider.kOnboarding3,
       title: context.text.AIPOWERED,
-      sectTtle1: context.text.AILearning,
-      sectTtle2: context.text.Assistant,
+      sectionTitle1: context.text.AILearning,
+      sectionTitle2: context.text.Assistant,
       subTitle: context.text.UseAItoolstohelp,
     ),
   ];
@@ -134,21 +114,21 @@ List<OnboardingPageModel> getOnboardingPages(BuildContext context) {
 List<AiServicesModel> getAiServicesList(BuildContext context) => [
   AiServicesModel(
     onTap: () {
-      RoutesManger.to(context, AiAssistantScreen.routeName);
+      RoutesManager.to(context, AiAssistantScreen.routeName);
     },
     title: context.text.AIAssistant,
     icon: CupertinoIcons.sparkles,
   ),
   AiServicesModel(
     onTap: () {
-      RoutesManger.to(context, QuizzesScreen.routeName);
+      RoutesManager.to(context, QuizzesScreen.routeName);
     },
     title: context.text.Quizzes,
     icon: CupertinoIcons.doc_append,
   ),
   AiServicesModel(
     onTap: () {
-      RoutesManger.to(context, SmartSummariesScreen.routeName);
+      RoutesManager.to(context, SmartSummariesScreen.routeName);
     },
 
     title: context.text.SmartSummaries,
@@ -156,14 +136,14 @@ List<AiServicesModel> getAiServicesList(BuildContext context) => [
   ),
   AiServicesModel(
     onTap: () {
-      RoutesManger.to(context, AcademicAchievementsScreen.routeName);
+      RoutesManager.to(context, AcademicAchievementsScreen.routeName);
     },
     title: context.text.AcademicAchievements,
     icon: CupertinoIcons.star,
   ),
 ];
 
-List<String> getSummaryLenths(BuildContext context) => [
+List<String> getSummaryLengths(BuildContext context) => [
   context.text.Short,
   context.text.Medium,
   context.text.Long,

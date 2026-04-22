@@ -3,8 +3,8 @@ import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/constants/shadows.dart';
 import 'package:flutter/material.dart';
 
-class AllContianerBigShadow extends StatelessWidget {
-  const AllContianerBigShadow({super.key, required this.child});
+class AllContainerBigShadow extends StatelessWidget {
+  const AllContainerBigShadow({super.key, required this.child});
   final Widget child;
   @override
   Widget build(BuildContext context) {

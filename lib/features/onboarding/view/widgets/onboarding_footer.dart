@@ -6,7 +6,7 @@ import 'package:edu_hub/core/widgets/small_indicator.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -37,7 +37,7 @@ class OnboardingFooter extends StatelessWidget {
             ),
           ),
         ),
-        Gap(AppHights.as48),
+        Gap(AppHeights.as48),
         ElevatedButton(
           onPressed: () {
             if (currentPage != onboardingPages.length - 1) {
@@ -46,7 +46,7 @@ class OnboardingFooter extends StatelessWidget {
                 curve: Curves.ease,
               );
             } else {
-              RoutesManger.toReplace(context, LoginScreen.routeName);
+              RoutesManager.toReplace(context, LoginScreen.routeName);
             }
           },
           child: Row(
@@ -65,19 +65,19 @@ class OnboardingFooter extends StatelessWidget {
                 kLocale == kEngLocale
                     ? CupertinoIcons.arrow_right
                     : CupertinoIcons.arrow_left,
-                size: AppHights.as24,
+                size: AppHeights.as24,
                 color: kWhite,
               ),
             ],
           ),
         ),
-        Gap(AppHights.as8),
+        Gap(AppHeights.as8),
         Visibility(
           visible: currentPage == onboardingPages.length - 1,
           child: AccountQuestion(
             isCentered: true,
             onPressed: () {
-              RoutesManger.to(context, SignupScreen.routeName);
+              RoutesManager.to(context, SignupScreen.routeName);
             },
             question: context.text.Donthaveanaccount,
             answer: context.text.Signup,

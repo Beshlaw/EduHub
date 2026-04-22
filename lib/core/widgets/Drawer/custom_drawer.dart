@@ -6,7 +6,7 @@ import 'package:edu_hub/features/profile/view/pages/profile_screen.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/routing/routes_manger.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
@@ -86,7 +86,7 @@ class KDrawerHeader extends StatelessWidget {
         ),
         trailing: IconButton(
           onPressed: () {
-            RoutesManger.toReplace(context, ProfileScreen.routeName);
+            RoutesManager.toReplace(context, ProfileScreen.routeName);
           },
           icon: Icon(Icons.arrow_forward_rounded, color: kWhite),
         ),
@@ -109,7 +109,7 @@ class DrawerTitle extends StatelessWidget {
         children: [
           Container(
             width: AppWidths.as32,
-            height: AppHights.as4,
+            height: AppHeights.as4,
             decoration: BoxDecoration(
               gradient: kGradient1,
               borderRadius: BorderRadius.circular(999),

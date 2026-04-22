@@ -20,7 +20,7 @@ class SignupGuardianForm extends StatelessWidget {
             context.text.CreateAccount,
             style: context.textTheme.titleLarge!.copyWith(color: kTitleText),
           ),
-          Gap(AppHights.as24),
+          Gap(AppHeights.as24),
           LabelFormField(
             label: context.text.FullName,
             formField: TextFormField(

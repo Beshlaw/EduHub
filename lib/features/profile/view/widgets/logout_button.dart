@@ -19,7 +19,7 @@ class LogoutButton extends StatelessWidget {
           children: [
             Transform.flip(
               flipX: kLocale == kEngLocale,
-              child: Icon(Icons.logout, size: AppHights.as24, color: kError),
+              child: Icon(Icons.logout, size: AppHeights.as24, color: kError),
             ),
             Gap(AppWidths.as16),
             Text(

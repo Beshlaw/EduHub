@@ -1,6 +1,7 @@
 import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/core/routing/app_router.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/features/quizzes/viewmodel/timer/cubit/timer_cubit.dart';
 import 'package:edu_hub/generated/l10n.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/core/theme/theme_data.dart';
@@ -20,15 +21,15 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-  bool isloading = false;
+  bool isLoading = false;
   void loadLocale() async {
     setState(() {
-      isloading = true;
+      isLoading = true;
     });
     final SharedPreferences prefs = await SharedPreferences.getInstance();
     kLocale = prefs.getString('locale') ?? kEngLocale;
     setState(() {
-      isloading = false;
+      isLoading = false;
     });
   }
 
@@ -40,12 +41,17 @@ class _MyAppState extends State<MyApp> {
 
   @override
   Widget build(BuildContext context) {
-    return isloading
+    return isLoading
         ? LoadingScreen()
         : ScreenUtilInit(
             designSize: const Size(414, 852),
-            builder: (context, child) => BlocProvider(
-              create: (context) => SignupNavigatorCounterCubit(),
+            builder: (context, child) => MultiBlocProvider(
+              providers: [
+                BlocProvider(
+                  create: (context) => SignupNavigatorCounterCubit(),
+                ),
+                BlocProvider(create: (context) => TimerCubit()),
+              ],
               child: MaterialApp(
                 locale: Locale(kLocale),
                 localizationsDelegates: [
