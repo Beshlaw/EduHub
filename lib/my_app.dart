@@ -1,6 +1,7 @@
 import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/core/routing/app_router.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/features/quizzes/view/pages/quizzes_questions_screen.dart';
 import 'package:edu_hub/generated/l10n.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
 import 'package:edu_hub/core/theme/theme_data.dart';

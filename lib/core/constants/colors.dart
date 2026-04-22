@@ -6,6 +6,7 @@ Color kTitleBackground = Color(0xffdcebff);
 Color kOrange = Color(0xffFF9F5A);
 Color kPink = Color(0xffFF6B9D);
 Color kGreen = Color(0xff4ADE80);
+Color kDarkGreen = Color(0xff00A63E);
 Color kLightBlue = Color(0xff60A5FA);
 Color kVeryLightBlue = Color(0xffBEDAFF);
 Color kBodyText = Color(0xff1E2939);

@@ -174,6 +174,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "NationalID": MessageLookupByLibrary.simpleMessage("National ID"),
     "Nationality": MessageLookupByLibrary.simpleMessage("Nationality"),
     "NewPassword": MessageLookupByLibrary.simpleMessage("New Password"),
+    "Next": MessageLookupByLibrary.simpleMessage("Next"),
     "NextStep": MessageLookupByLibrary.simpleMessage("Next Step"),
     "NovaAI": MessageLookupByLibrary.simpleMessage("Nova AI"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
@@ -186,9 +187,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "Personal Information",
     ),
     "PhoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "Previous": MessageLookupByLibrary.simpleMessage("Previous"),
     "Profile": MessageLookupByLibrary.simpleMessage("Profile"),
     "ProfilePicture": MessageLookupByLibrary.simpleMessage("Profile Picture"),
     "Progress": MessageLookupByLibrary.simpleMessage("Progress"),
+    "QuestionNavigation": MessageLookupByLibrary.simpleMessage(
+      "Question Navigation",
+    ),
     "Questionnaire": MessageLookupByLibrary.simpleMessage("Questionnaire"),
     "QuizInstructions": MessageLookupByLibrary.simpleMessage(
       "Quiz Instructions",
@@ -222,6 +227,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "StudentServicesPortal": MessageLookupByLibrary.simpleMessage(
       "Student Services Portal",
     ),
+    "SubmitQuiz": MessageLookupByLibrary.simpleMessage("Submit Quiz"),
     "SummaryLength": MessageLookupByLibrary.simpleMessage("Summary Length:"),
     "The4DigitCodesenttoyouremail": MessageLookupByLibrary.simpleMessage(
       "The 4 Digit Code sent to your email",
@@ -229,6 +235,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "Timelimitis30minutes": MessageLookupByLibrary.simpleMessage(
       "Time limit is 30 minutes",
     ),
+    "TipYouranswerwillbeautomaticallygradedbyAI":
+        MessageLookupByLibrary.simpleMessage(
+          "Tip: Your answer will be automatically graded by AI",
+        ),
     "TotalPoints": MessageLookupByLibrary.simpleMessage("Total Points"),
     "TotalQuestions": MessageLookupByLibrary.simpleMessage("Total Questions"),
     "TrackYour": MessageLookupByLibrary.simpleMessage("Track Your"),
@@ -253,6 +263,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "Welcome to the Smart Quiz",
     ),
     "WorkPlace": MessageLookupByLibrary.simpleMessage("Work Place"),
+    "WriteyouranswerhereBeasdetailedaspossible":
+        MessageLookupByLibrary.simpleMessage(
+          "Write your answer here... Be as detailed as possible to get a higher score",
+        ),
     "Youcannotpausethequizonceitstarts": MessageLookupByLibrary.simpleMessage(
       "You cannot pause the quiz once it starts.",
     ),

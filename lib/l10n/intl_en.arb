@@ -145,5 +145,11 @@
     "StartQuiz": "Start Quiz",
     "Youcannotpausethequizonceitstarts": "You cannot pause the quiz once it starts.",
     "MultipleChoice": "Multiple Choice",
-    "points": "points"
+    "points": "points",
+    "TipYouranswerwillbeautomaticallygradedbyAI": "Tip: Your answer will be automatically graded by AI",
+    "WriteyouranswerhereBeasdetailedaspossible": "Write your answer here... Be as detailed as possible to get a higher score",
+    "QuestionNavigation": "Question Navigation",
+    "Next": "Next",
+    "Previous": "Previous",
+    "SubmitQuiz": "Submit Quiz"
 }

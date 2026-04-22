@@ -1222,6 +1222,51 @@ class S {
   String get points {
     return Intl.message('points', name: 'points', desc: '', args: []);
   }
+
+  /// `Tip: Your answer will be automatically graded by AI`
+  String get TipYouranswerwillbeautomaticallygradedbyAI {
+    return Intl.message(
+      'Tip: Your answer will be automatically graded by AI',
+      name: 'TipYouranswerwillbeautomaticallygradedbyAI',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Write your answer here... Be as detailed as possible to get a higher score`
+  String get WriteyouranswerhereBeasdetailedaspossible {
+    return Intl.message(
+      'Write your answer here... Be as detailed as possible to get a higher score',
+      name: 'WriteyouranswerhereBeasdetailedaspossible',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Question Navigation`
+  String get QuestionNavigation {
+    return Intl.message(
+      'Question Navigation',
+      name: 'QuestionNavigation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next`
+  String get Next {
+    return Intl.message('Next', name: 'Next', desc: '', args: []);
+  }
+
+  /// `Previous`
+  String get Previous {
+    return Intl.message('Previous', name: 'Previous', desc: '', args: []);
+  }
+
+  /// `Submit Quiz`
+  String get SubmitQuiz {
+    return Intl.message('Submit Quiz', name: 'SubmitQuiz', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
