@@ -1,12 +1,11 @@
-import 'package:edu_hub/core/constants/helpers.dart';
+import 'package:edu_hub/features/app/viewmodel/app_preferences_cubit.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_phoenix/flutter_phoenix.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gap/gap.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 class HomeAppBar extends StatelessWidget implements PreferredSize {
   const HomeAppBar({
@@ -50,16 +49,18 @@ class CustomAppBar extends StatelessWidget {
       actions: [
         Gap(AppPadding.as16),
         InkWell(
-          onTap: () async {
-            final String lang = kLocale == kEngLocale
-                ? kArabicLocale
-                : kEngLocale;
-            final SharedPreferences prefs =
-                await SharedPreferences.getInstance();
-            await prefs.setString('locale', lang);
-            if (context.mounted) {
-              Phoenix.rebirth(context);
-            }
+          onTap: () {
+            // OLD UI LOGIC (commented as requested):
+            // final String lang = kLocale == kEngLocale
+            //     ? kArabicLocale
+            //     : kEngLocale;
+            // final SharedPreferences prefs =
+            //     await SharedPreferences.getInstance();
+            // await prefs.setString('locale', lang);
+            // if (context.mounted) {
+            //   Phoenix.rebirth(context);
+            // }
+            context.read<AppPreferencesCubit>().toggleLocale();
           },
           child: Container(
             padding: EdgeInsets.all(AppPadding.as10),

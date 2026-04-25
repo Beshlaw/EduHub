@@ -49,7 +49,18 @@ class DrawerListGenerator extends StatelessWidget {
       children: List.generate(
         list.length,
         (index) => ListTile(
-          onTap: list[index].onTap,
+          onTap: () {
+            if (list[index] is AiServicesModel) {
+              RoutesManager.to(
+                context,
+                (list[index] as AiServicesModel).routeName,
+              );
+              return;
+            }
+            if (list[index] is StudentServicesModel) {
+              (list[index] as StudentServicesModel).onTap();
+            }
+          },
           leading: HomeIconBox(
             color: withColor ? list[index].color : kPrimaryColor,
             icon: list[index].icon,

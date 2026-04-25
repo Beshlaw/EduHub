@@ -7,7 +7,6 @@ import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/images_provider.dart';
-import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_guardian_form.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_password_form.dart';
 import 'package:edu_hub/features/auth/view/widgets/signup_personal_form.dart';
@@ -112,34 +111,33 @@ List<OnboardingPageModel> getOnboardingPages(BuildContext context) {
 }
 
 List<AiServicesModel> getAiServicesList(BuildContext context) => [
+  // OLD UI LOGIC (commented as requested):
+  // AiServicesModel(
+  //   onTap: () {
+  //     RoutesManager.to(context, AiAssistantScreen.routeName);
+  //   },
+  //   title: context.text.AIAssistant,
+  //   icon: CupertinoIcons.sparkles,
+  // ),
   AiServicesModel(
-    onTap: () {
-      RoutesManager.to(context, AiAssistantScreen.routeName);
-    },
     title: context.text.AIAssistant,
     icon: CupertinoIcons.sparkles,
+    routeName: AiAssistantScreen.routeName,
   ),
   AiServicesModel(
-    onTap: () {
-      RoutesManager.to(context, QuizzesScreen.routeName);
-    },
     title: context.text.Quizzes,
     icon: CupertinoIcons.doc_append,
+    routeName: QuizzesScreen.routeName,
   ),
   AiServicesModel(
-    onTap: () {
-      RoutesManager.to(context, SmartSummariesScreen.routeName);
-    },
-
     title: context.text.SmartSummaries,
     icon: CupertinoIcons.book,
+    routeName: SmartSummariesScreen.routeName,
   ),
   AiServicesModel(
-    onTap: () {
-      RoutesManager.to(context, AcademicAchievementsScreen.routeName);
-    },
     title: context.text.AcademicAchievements,
     icon: CupertinoIcons.star,
+    routeName: AcademicAchievementsScreen.routeName,
   ),
 ];
 

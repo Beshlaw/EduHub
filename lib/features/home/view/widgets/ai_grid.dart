@@ -1,5 +1,6 @@
 import 'package:edu_hub/features/home/model/ai_services_model.dart';
 import 'package:edu_hub/core/constants/helpers.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/features/home/view/widgets/ai_container.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:flutter/cupertino.dart';
@@ -24,7 +25,11 @@ class AiGrid extends StatelessWidget {
         (index) => AiContainer(
           title: services[index].title,
           icon: services[index].icon,
-          onTap: services[index].onTap,
+          onTap: () {
+            // OLD UI LOGIC (commented as requested):
+            // onTap: services[index].onTap,
+            RoutesManager.to(context, services[index].routeName);
+          },
         ),
       ),
     );

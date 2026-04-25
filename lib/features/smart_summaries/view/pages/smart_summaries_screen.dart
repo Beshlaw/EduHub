@@ -5,7 +5,9 @@ import 'package:edu_hub/core/widgets/floating_chat_button/floating_chat_button.d
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
+import 'package:edu_hub/features/smart_summaries/viewmodel/smart_summaries_cubit.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SmartSummariesScreen extends StatelessWidget {
@@ -16,7 +18,7 @@ class SmartSummariesScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: kFrameBackground,
       appBar: customAllAppBar(context, context.text.SmartSummaries),
-      drawer: CustomDrawer(),
+      drawer: const CustomDrawer(),
       body: Padding(
         padding: EdgeInsets.all(AppPadding.as32),
         child: Stack(
@@ -29,7 +31,7 @@ class SmartSummariesScreen extends StatelessWidget {
                   withNum: true,
                 ),
                 Gap(AppPadding.as12),
-                CoursesContainer(),
+                const CoursesContainer(),
                 Gap(AppHeights.as16),
                 SectionCounter(
                   withNum: true,
@@ -37,7 +39,7 @@ class SmartSummariesScreen extends StatelessWidget {
                   title: context.text.ChooseLecturetoSummarize,
                 ),
                 Gap(AppPadding.as12),
-                CoursesContainer(),
+                const CoursesContainer(),
                 Gap(AppHeights.as16),
                 SectionCounter(
                   withNum: false,
@@ -59,7 +61,7 @@ class SmartSummariesScreen extends StatelessWidget {
                 Gap(AppHeights.as48),
               ],
             ),
-            FloatingChatButton(),
+            const FloatingChatButton(),
           ],
         ),
       ),
@@ -67,32 +69,32 @@ class SmartSummariesScreen extends StatelessWidget {
   }
 }
 
-class SummaryLengthRow extends StatefulWidget {
+class SummaryLengthRow extends StatelessWidget {
   const SummaryLengthRow({super.key, required this.itemList});
-  final List itemList;
+  final List<String> itemList;
 
-  @override
-  State<SummaryLengthRow> createState() => _SummaryLengthRowState();
-}
-
-class _SummaryLengthRowState extends State<SummaryLengthRow> {
-  int selectedItem = 0;
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: List.generate(
-        widget.itemList.length,
-        (index) => SummaryLengthItem(
-          isSelected: selectedItem == index,
-          title: widget.itemList[index],
-          onTap: () {
-            setState(() {
-              selectedItem = index;
-            });
-          },
-        ),
-      ),
+    return BlocBuilder<SmartSummariesCubit, SmartSummariesState>(
+      builder: (context, state) {
+        return Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: List.generate(
+            itemList.length,
+            (index) => SummaryLengthItem(
+              isSelected: state.selectedLengthIndex == index,
+              title: itemList[index],
+              onTap: () {
+                // OLD UI LOGIC (commented as requested):
+                // setState(() {
+                //   selectedItem = index;
+                // });
+                context.read<SmartSummariesCubit>().selectLength(index);
+              },
+            ),
+          ),
+        );
+      },
     );
   }
 }
@@ -112,7 +114,7 @@ class SummaryLengthItem extends StatelessWidget {
     return InkWell(
       onTap: onTap,
       child: AnimatedContainer(
-        duration: Duration(milliseconds: 300),
+        duration: const Duration(milliseconds: 300),
         height: AppHeights.as36,
         width: AppWidths.as104,
         decoration: BoxDecoration(
@@ -147,7 +149,7 @@ class CoursesContainer extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppRadius.as16),
         child: ListView(
           shrinkWrap: true,
-          children: List.generate(8, (index) => ItemLine()),
+          children: List.generate(8, (index) => const ItemLine()),
         ),
       ),
     );
@@ -160,12 +162,12 @@ class ItemLine extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return AnimatedContainer(
-      duration: Duration(milliseconds: 300),
+      duration: const Duration(milliseconds: 300),
       padding: EdgeInsets.symmetric(
         horizontal: AppPadding.as16,
         vertical: AppPadding.as12,
       ),
-      decoration: BoxDecoration(
+      decoration: const BoxDecoration(
         color: kWhite,
         border: Border(bottom: BorderSide(color: kLightGray)),
       ),
@@ -207,7 +209,7 @@ class SectionCounter extends StatelessWidget {
         withNum
             ? Container(
                 padding: EdgeInsets.all(AppPadding.as10),
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   color: kPrimaryColor,
                   shape: BoxShape.circle,
                 ),
@@ -216,7 +218,7 @@ class SectionCounter extends StatelessWidget {
                   style: context.textTheme.bodyMedium!.copyWith(color: kWhite),
                 ),
               )
-            : SizedBox(),
+            : const SizedBox(),
         Gap(AppWidths.as8),
         Text(
           title,
