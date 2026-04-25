@@ -63,10 +63,6 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
                   height: MediaQuery.of(context).size.height,
                   child: PageView(
                     onPageChanged: (value) {
-                      // OLD UI LOGIC (commented as requested):
-                      // setState(() {
-                      //   currentPage = value;
-                      // });
                       context.read<QuizCubit>().setCurrentIndex(value);
                     },
                     controller: _controller,
@@ -91,10 +87,7 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
                   isTimerFinished: isTimerFinished,
                   onTimerFinished: () {
                     context.read<QuizCubit>().setCurrentIndex(0);
-                    RoutesManager.to(
-                      context,
-                      QuizzesAnswersScreen.routeName,
-                    );
+                    RoutesManager.to(context, QuizzesAnswersScreen.routeName);
                   },
                   onPrevious: () {
                     _controller.previousPage(
@@ -104,6 +97,11 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
                     context.read<QuizCubit>().previousQuestion();
                   },
                   onNext: () {
+                    if (currentPage == totalQuestions - 1) {
+                      context.read<QuizCubit>().setCurrentIndex(0);
+                      RoutesManager.to(context, QuizzesAnswersScreen.routeName);
+                      return;
+                    }
                     _controller.nextPage(
                       duration: const Duration(milliseconds: 300),
                       curve: Curves.easeInOut,
