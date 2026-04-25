@@ -15,7 +15,7 @@ import 'package:edu_hub/features/quizzes/view/pages/quizzes_answers_screen.dart'
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_questions_screen.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
 import 'package:edu_hub/features/quizzes/viewmodel/quiz/quiz_cubit.dart';
-import 'package:edu_hub/features/quizzes/viewmodel/timer/cubit/timer_cubit.dart';
+import 'package:edu_hub/features/quizzes/viewmodel/timer/timer_cubit.dart';
 import 'package:edu_hub/features/smart_summaries/view/pages/smart_summaries_screen.dart';
 import 'package:edu_hub/features/smart_summaries/viewmodel/smart_summaries_cubit.dart';
 import 'package:edu_hub/features/splash/view/pages/splash_screen.dart';
@@ -65,6 +65,9 @@ class Routes {
       ],
       child: const QuizzesQuestionsScreen(),
     ),
-    QuizzesAnswersScreen.routeName: () => const QuizzesAnswersScreen(),
+    QuizzesAnswersScreen.routeName: () => BlocProvider(
+      create: (context) => QuizCubit(),
+      child: QuizzesAnswersScreen(),
+    ),
   };
 }

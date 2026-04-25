@@ -1,15 +1,15 @@
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
-import 'package:edu_hub/core/widgets/all_container_big_shadow.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
-import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/core/widgets/number_container.dart';
+import 'package:edu_hub/features/quizzes/view/pages/quizzes_answers_screen.dart';
+import 'package:edu_hub/features/quizzes/view/widgets/quiz_navigation_buttons.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/question_container.dart';
+import 'package:edu_hub/features/quizzes/view/widgets/quiz_navigation_panel.dart';
 import 'package:edu_hub/features/quizzes/view/widgets/quizzes_questions_header.dart';
 import 'package:edu_hub/features/quizzes/viewmodel/quiz/quiz_cubit.dart';
-import 'package:edu_hub/features/quizzes/viewmodel/timer/cubit/timer_cubit.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:edu_hub/features/quizzes/viewmodel/timer/timer_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
@@ -46,6 +46,9 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
       builder: (context, state) {
         final int currentPage = state.currentIndex;
         final int totalQuestions = state.questions.length;
+        final bool isTimerFinished = context.select<TimerCubit, bool>(
+          (timerCubit) => timerCubit.state.startTime == 0,
+        );
         return Scaffold(
           drawer: const CustomDrawer(),
           appBar: customAllAppBar(context, context.text.Quizzes),
@@ -77,108 +80,36 @@ class _QuizzesQuestionsScreenState extends State<QuizzesQuestionsScreen> {
                     ),
                   ),
                 ),
-                AllContainerBigShadow(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        context.text.QuestionNavigation,
-                        style: context.textTheme.displayLarge,
-                      ),
-                      Gap(AppPadding.as12),
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: List.generate(
-                          totalQuestions,
-                          (index) => NumberContainer(
-                            color: currentPage == index
-                                ? kPrimaryColor
-                                : currentPage > index
-                                ? kDarkGreen
-                                : kBlack,
-                            num: index + 1,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
+                QuizNavigationPanel(
+                  currentPage: currentPage,
+                  totalQuestions: totalQuestions,
                 ),
                 Gap(AppPadding.as24),
-                Padding(
-                  padding: EdgeInsets.symmetric(horizontal: AppPadding.as16),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: ElevatedButton(
-                          style: ElevatedButton.styleFrom(
-                            backgroundColor: kTitleBackground,
-                          ),
-                          onPressed: () {
-                            _controller.previousPage(
-                              duration: const Duration(milliseconds: 300),
-                              curve: Curves.easeInOut,
-                            );
-                            context.read<QuizCubit>().previousQuestion();
-                          },
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Icon(
-                                Icons.arrow_back_ios_rounded,
-                                color: kBlack.withAlpha(200),
-                                size: AppWidths.as16,
-                              ),
-                              Text(
-                                context.text.Previous,
-                                style: context.textTheme.bodyMedium!.copyWith(
-                                  color: kBlack.withAlpha(200),
-                                ),
-                              ),
-                              const SizedBox(),
-                            ],
-                          ),
-                        ),
-                      ),
-                      Gap(AppPadding.as8),
-                      Expanded(
-                        child: ElevatedButton(
-                          style: ElevatedButton.styleFrom(
-                            backgroundColor: currentPage == totalQuestions - 1
-                                ? kDarkGreen
-                                : kPrimaryColor,
-                          ),
-                          onPressed: () {
-                            _controller.nextPage(
-                              duration: const Duration(milliseconds: 300),
-                              curve: Curves.easeInOut,
-                            );
-                            context.read<QuizCubit>().nextQuestion();
-                          },
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              const SizedBox(),
-                              Text(
-                                currentPage == totalQuestions - 1
-                                    ? context.text.SubmitQuiz
-                                    : context.text.Next,
-                                style: context.textTheme.bodyMedium!.copyWith(
-                                  color: kWhite,
-                                ),
-                              ),
-                              Icon(
-                                currentPage == totalQuestions - 1
-                                    ? CupertinoIcons.paperplane
-                                    : Icons.arrow_forward_ios_rounded,
-                                color: kWhite,
-                                size: AppWidths.as16,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
+                QuizNavigationButtons(
+                  currentPage: currentPage,
+                  totalQuestions: totalQuestions,
+                  isTimerFinished: isTimerFinished,
+                  onTimerFinished: () {
+                    context.read<QuizCubit>().setCurrentIndex(0);
+                    RoutesManager.to(
+                      context,
+                      QuizzesAnswersScreen.routeName,
+                    );
+                  },
+                  onPrevious: () {
+                    _controller.previousPage(
+                      duration: const Duration(milliseconds: 300),
+                      curve: Curves.easeInOut,
+                    );
+                    context.read<QuizCubit>().previousQuestion();
+                  },
+                  onNext: () {
+                    _controller.nextPage(
+                      duration: const Duration(milliseconds: 300),
+                      curve: Curves.easeInOut,
+                    );
+                    context.read<QuizCubit>().nextQuestion();
+                  },
                 ),
                 Gap(AppPadding.as24),
               ],

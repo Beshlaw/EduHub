@@ -3,7 +3,7 @@ import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/core/widgets/small_container_light_color.dart';
-import 'package:edu_hub/features/quizzes/viewmodel/timer/cubit/timer_cubit.dart';
+import 'package:edu_hub/features/quizzes/viewmodel/timer/timer_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
@@ -26,10 +26,14 @@ class KTimer extends StatelessWidget {
             BlocBuilder<TimerCubit, TimerState>(
               builder: (context, state) {
                 final int startTime = state.startTime;
-                final String minutes =
-                    (startTime ~/ 60).toString().padLeft(2, '0');
-                final String seconds =
-                    (startTime % 60).toString().padLeft(2, '0');
+                final String minutes = (startTime ~/ 60).toString().padLeft(
+                  2,
+                  '0',
+                );
+                final String seconds = (startTime % 60).toString().padLeft(
+                  2,
+                  '0',
+                );
                 return Text(
                   '$minutes:$seconds',
                   style: context.textTheme.displayLarge!.copyWith(

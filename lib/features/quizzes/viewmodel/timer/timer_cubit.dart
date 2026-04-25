@@ -1,6 +1,10 @@
 import 'dart:async';
 import 'package:flutter_bloc/flutter_bloc.dart';
-part 'timer_state.dart';
+
+class TimerState {
+  final int startTime;
+  TimerState({required this.startTime});
+}
 
 class TimerCubit extends Cubit<TimerState> {
   TimerCubit() : super(TimerState(startTime: 30 * 60));

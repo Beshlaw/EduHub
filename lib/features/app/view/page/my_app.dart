@@ -19,18 +19,6 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-  // OLD UI LOGIC (commented as requested):
-  // bool isLoading = false;
-  // void loadLocale() async {
-  //   setState(() {
-  //     isLoading = true;
-  //   });
-  //   final SharedPreferences prefs = await SharedPreferences.getInstance();
-  //   kLocale = prefs.getString('locale') ?? kEngLocale;
-  //   setState(() {
-  //     isLoading = false;
-  //   });
-  // }
   late final AppPreferencesCubit _appPreferencesCubit;
 
   @override
@@ -48,24 +36,6 @@ class _MyAppState extends State<MyApp> {
 
   @override
   Widget build(BuildContext context) {
-    // OLD UI LOGIC (commented as requested):
-    // return isLoading
-    //     ? LoadingScreen()
-    //     : ScreenUtilInit(
-    //         designSize: const Size(414, 852),
-    //         builder: (context, child) => MultiBlocProvider(
-    //           providers: [
-    //             BlocProvider(
-    //               create: (context) => SignupNavigatorCounterCubit(),
-    //             ),
-    //             BlocProvider(create: (context) => TimerCubit()),
-    //           ],
-    //           child: MaterialApp(
-    //             locale: Locale(kLocale),
-    //             ...
-    //           ),
-    //         ),
-    //       );
     return BlocProvider.value(
       value: _appPreferencesCubit,
       child: BlocBuilder<AppPreferencesCubit, AppPreferencesState>(
