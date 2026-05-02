@@ -1,8 +1,10 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
+import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
+import 'package:edu_hub/features/fees/view/pages/payment_screen.dart';
 import 'package:edu_hub/features/fees/view/widgets/fees_card.dart';
 import 'package:edu_hub/features/fees/view/widgets/fees_info_tile.dart';
 import 'package:edu_hub/features/fees/viewmodel/fees_viewmodel.dart';
@@ -40,7 +42,9 @@ class FeesScreen extends StatelessWidget {
             ),
             Gap(AppPadding.as32),
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                RoutesManager.to(context, PaymentScreen.routeName);
+              },
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [

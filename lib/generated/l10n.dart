@@ -1397,6 +1397,66 @@ class S {
   String get Date {
     return Intl.message('Date', name: 'Date', desc: '', args: []);
   }
+
+  /// `Pay`
+  String get Pay {
+    return Intl.message('Pay', name: 'Pay', desc: '', args: []);
+  }
+
+  /// `Pay via any Fawry outlet`
+  String get PayviaanyFawryoutlet {
+    return Intl.message(
+      'Pay via any Fawry outlet',
+      name: 'PayviaanyFawryoutlet',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Fawry`
+  String get Fawry {
+    return Intl.message('Fawry', name: 'Fawry', desc: '', args: []);
+  }
+
+  /// `Pay Selected Fees`
+  String get PaySelectedFees {
+    return Intl.message(
+      'Pay Selected Fees',
+      name: 'PaySelectedFees',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Selected Fees:`
+  String get SelectedFees {
+    return Intl.message(
+      'Selected Fees:',
+      name: 'SelectedFees',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Total Amount:`
+  String get TotalAmount {
+    return Intl.message(
+      'Total Amount:',
+      name: 'TotalAmount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Select fees to pay`
+  String get Selectfeestopay {
+    return Intl.message(
+      'Select fees to pay',
+      name: 'Selectfeestopay',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -140,6 +140,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "Excellent": MessageLookupByLibrary.simpleMessage("Excellent"),
     "Faculty": MessageLookupByLibrary.simpleMessage("Faculty"),
     "Fair": MessageLookupByLibrary.simpleMessage("Fair"),
+    "Fawry": MessageLookupByLibrary.simpleMessage("Fawry"),
     "Fees": MessageLookupByLibrary.simpleMessage("Fees"),
     "Fillinthedetailsbelowtocreateyouraccount":
         MessageLookupByLibrary.simpleMessage(
@@ -194,7 +195,14 @@ class MessageLookup extends MessageLookupByLibrary {
     "PasswordSettings": MessageLookupByLibrary.simpleMessage(
       "Password Settings",
     ),
+    "Pay": MessageLookupByLibrary.simpleMessage("Pay"),
+    "PaySelectedFees": MessageLookupByLibrary.simpleMessage(
+      "Pay Selected Fees",
+    ),
     "PayUnpaidFees": MessageLookupByLibrary.simpleMessage("Pay Unpaid Fees"),
+    "PayviaanyFawryoutlet": MessageLookupByLibrary.simpleMessage(
+      "Pay via any Fawry outlet",
+    ),
     "PersonalData": MessageLookupByLibrary.simpleMessage("Personal Data"),
     "PersonalInformation": MessageLookupByLibrary.simpleMessage(
       "Personal Information",
@@ -230,6 +238,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "SaveChanges": MessageLookupByLibrary.simpleMessage("Save Changes"),
     "Schedules": MessageLookupByLibrary.simpleMessage("Schedules"),
     "Score": MessageLookupByLibrary.simpleMessage("Score"),
+    "SelectedFees": MessageLookupByLibrary.simpleMessage("Selected Fees:"),
+    "Selectfeestopay": MessageLookupByLibrary.simpleMessage(
+      "Select fees to pay",
+    ),
     "SendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "SendResetLink": MessageLookupByLibrary.simpleMessage("Send Reset Link"),
     "Services": MessageLookupByLibrary.simpleMessage("Services"),
@@ -257,6 +269,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage(
           "Tip: Your answer will be automatically graded by AI",
         ),
+    "TotalAmount": MessageLookupByLibrary.simpleMessage("Total Amount:"),
     "TotalFees": MessageLookupByLibrary.simpleMessage("Total Fees"),
     "TotalPaid": MessageLookupByLibrary.simpleMessage("Total Paid"),
     "TotalPoints": MessageLookupByLibrary.simpleMessage("Total Points"),

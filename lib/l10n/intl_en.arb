@@ -173,5 +173,12 @@
     "AcademicFees": "Academic Fees",
     "EGP": "EGP",
     "Unpaid": "Unpaid",
-    "Date": "Date"
+    "Date": "Date",
+    "Pay": "Pay",
+    "PayviaanyFawryoutlet": "Pay via any Fawry outlet",
+    "Fawry": "Fawry",
+    "PaySelectedFees": "Pay Selected Fees",
+    "SelectedFees": "Selected Fees:",
+    "TotalAmount": "Total Amount:",
+    "Selectfeestopay": "Select fees to pay"
 }
