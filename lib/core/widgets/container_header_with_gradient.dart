@@ -1,7 +1,6 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/features/quizzes/view/widgets/quizzes_body.dart';
 import 'package:flutter/material.dart';
 
 class ContainerHeaderWithGradient extends StatelessWidget {
@@ -44,7 +43,6 @@ class ContainerHeaderWithGradient extends StatelessWidget {
             ],
           ),
         ),
-        QuizzesBody(),
       ],
     );
   }

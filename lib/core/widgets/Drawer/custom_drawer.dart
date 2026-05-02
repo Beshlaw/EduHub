@@ -23,9 +23,9 @@ class CustomDrawer extends StatelessWidget {
       child: ListView(
         children: [
           KDrawerHeader(),
-          DrawerTitle(title: context.text.AITools),
+          DrawerDivider(title: context.text.AITools),
           DrawerListGenerator(list: aiServices, withColor: false),
-          DrawerTitle(title: context.text.StudentServices),
+          DrawerDivider(title: context.text.StudentServices),
           DrawerListGenerator(list: studentServices, withColor: true),
         ],
       ),
@@ -58,7 +58,11 @@ class DrawerListGenerator extends StatelessWidget {
               return;
             }
             if (list[index] is StudentServicesModel) {
-              (list[index] as StudentServicesModel).onTap();
+              RoutesManager.to(
+                context,
+                (list[index] as StudentServicesModel).route,
+              );
+              return;
             }
           },
           leading: HomeIconBox(
@@ -106,8 +110,8 @@ class KDrawerHeader extends StatelessWidget {
   }
 }
 
-class DrawerTitle extends StatelessWidget {
-  const DrawerTitle({super.key, required this.title});
+class DrawerDivider extends StatelessWidget {
+  const DrawerDivider({super.key, required this.title});
   final String title;
   @override
   Widget build(BuildContext context) {

@@ -1,3 +1,4 @@
+import 'package:edu_hub/core/widgets/k_icon_button.dart';
 import 'package:edu_hub/features/app/viewmodel/app_preferences_cubit.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
@@ -66,7 +67,7 @@ class CustomAppBar extends StatelessWidget {
             padding: EdgeInsets.all(AppPadding.as10),
             decoration: BoxDecoration(
               border: Border.all(color: kDescription, width: 2),
-              borderRadius: BorderRadius.circular(10.r),
+              borderRadius: BorderRadius.circular(AppRadius.as10),
             ),
             child: Icon(CupertinoIcons.globe, color: kDescription),
           ),
@@ -75,16 +76,10 @@ class CustomAppBar extends StatelessWidget {
           onPressed: () {},
           icon: Icon(CupertinoIcons.bell, color: kBlack),
         ),
-        InkWell(
+        KIconButton(
           onTap: profileOnTap,
-          child: Container(
-            padding: EdgeInsets.all(AppPadding.as10),
-            decoration: BoxDecoration(
-              color: kPrimaryColor,
-              borderRadius: BorderRadius.circular(10.r),
-            ),
-            child: Icon(CupertinoIcons.person, color: kWhite),
-          ),
+          color: kPrimaryColor,
+          icon: Icon(CupertinoIcons.person, color: kWhite),
         ),
         Gap(AppPadding.as16),
       ],

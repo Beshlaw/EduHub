@@ -7,12 +7,17 @@ import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
 class StudentServiceContainer extends StatelessWidget {
-  const StudentServiceContainer({super.key, required this.studentServices});
+  const StudentServiceContainer({
+    super.key,
+    required this.studentServices,
+    required this.onTap,
+  });
   final StudentServicesModel studentServices;
+  final void Function() onTap;
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      onTap: () {},
+      onTap: onTap,
       child: Container(
         padding: EdgeInsets.all(AppPadding.as16),
         decoration: BoxDecoration(

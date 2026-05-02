@@ -13,7 +13,7 @@ class ButtonWithIcon extends StatelessWidget {
       child: Container(
         padding: EdgeInsets.all(AppPadding.as8),
         decoration: BoxDecoration(
-          color: kPrimaryColor,
+          gradient: kGradient1,
           borderRadius: BorderRadius.circular(AppRadius.as10),
         ),
         child: Icon(icon, color: kWhite, size: AppHeights.as16),

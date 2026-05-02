@@ -5,6 +5,7 @@ import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:edu_hub/features/auth/viewmodel/login/login_cubit.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/signup_submit_cubit.dart';
+import 'package:edu_hub/features/fees/view/pages/fees_screen.dart';
 import 'package:edu_hub/features/forgot_password/view/pages/forget_password_screen.dart';
 import 'package:edu_hub/features/forgot_password/viewmodel/forgot_password_cubit.dart';
 import 'package:edu_hub/features/home/view/pages/home_screen.dart';
@@ -69,5 +70,6 @@ class Routes {
       create: (context) => QuizCubit(),
       child: QuizzesAnswersScreen(),
     ),
+    FeesScreen.routeName: () => const FeesScreen(),
   };
 }

@@ -38,6 +38,7 @@ class AppHeights {
   static double as88 = 88.0.h;
   static double as100 = 100.0.h;
   static double as122 = 122.0.h;
+  static double as128 = 128.0.h;
   static double as242 = 242.0.h;
   static double as350 = 350.0.h;
   static double as370 = 370.0.h;
@@ -59,6 +60,7 @@ class AppWidths {
   static double as68 = 68.0.w;
   static double as92 = 92.0.w;
   static double as104 = 104.0.w;
+  static double as128 = 128.0.w;
   static double as183 = 183.0.w;
   static double as196 = 196.0.w;
   static double as310 = 310.0.w;

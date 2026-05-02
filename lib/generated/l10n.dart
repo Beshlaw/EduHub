@@ -1267,6 +1267,136 @@ class S {
   String get SubmitQuiz {
     return Intl.message('Submit Quiz', name: 'SubmitQuiz', desc: '', args: []);
   }
+
+  /// `Quiz Completed!`
+  String get QuizCompleted {
+    return Intl.message(
+      'Quiz Completed!',
+      name: 'QuizCompleted',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your answers have been graded successfully!`
+  String get Youranswershavebeengradedsuccessfully {
+    return Intl.message(
+      'Your answers have been graded successfully!',
+      name: 'Youranswershavebeengradedsuccessfully',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Score`
+  String get Score {
+    return Intl.message('Score', name: 'Score', desc: '', args: []);
+  }
+
+  /// `out of`
+  String get OutOf {
+    return Intl.message('out of', name: 'OutOf', desc: '', args: []);
+  }
+
+  /// `Correct`
+  String get Correct {
+    return Intl.message('Correct', name: 'Correct', desc: '', args: []);
+  }
+
+  /// `AI`
+  String get AI {
+    return Intl.message('AI', name: 'AI', desc: '', args: []);
+  }
+
+  /// `Retake Quiz`
+  String get RetakeQuiz {
+    return Intl.message('Retake Quiz', name: 'RetakeQuiz', desc: '', args: []);
+  }
+
+  /// `Excellent`
+  String get Excellent {
+    return Intl.message('Excellent', name: 'Excellent', desc: '', args: []);
+  }
+
+  /// `Good`
+  String get Good {
+    return Intl.message('Good', name: 'Good', desc: '', args: []);
+  }
+
+  /// `Fair`
+  String get Fair {
+    return Intl.message('Fair', name: 'Fair', desc: '', args: []);
+  }
+
+  /// `Poor`
+  String get Poor {
+    return Intl.message('Poor', name: 'Poor', desc: '', args: []);
+  }
+
+  /// `Back to Home`
+  String get BacktoHome {
+    return Intl.message('Back to Home', name: 'BacktoHome', desc: '', args: []);
+  }
+
+  /// `Total Fees`
+  String get TotalFees {
+    return Intl.message('Total Fees', name: 'TotalFees', desc: '', args: []);
+  }
+
+  /// `Total Paid`
+  String get TotalPaid {
+    return Intl.message('Total Paid', name: 'TotalPaid', desc: '', args: []);
+  }
+
+  /// `Paid`
+  String get Paid {
+    return Intl.message('Paid', name: 'Paid', desc: '', args: []);
+  }
+
+  /// `Remaining`
+  String get Remaining {
+    return Intl.message('Remaining', name: 'Remaining', desc: '', args: []);
+  }
+
+  /// `Not Paid`
+  String get NotPaid {
+    return Intl.message('Not Paid', name: 'NotPaid', desc: '', args: []);
+  }
+
+  /// `Pay Unpaid Fees`
+  String get PayUnpaidFees {
+    return Intl.message(
+      'Pay Unpaid Fees',
+      name: 'PayUnpaidFees',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Academic Fees`
+  String get AcademicFees {
+    return Intl.message(
+      'Academic Fees',
+      name: 'AcademicFees',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `EGP`
+  String get EGP {
+    return Intl.message('EGP', name: 'EGP', desc: '', args: []);
+  }
+
+  /// `Unpaid`
+  String get Unpaid {
+    return Intl.message('Unpaid', name: 'Unpaid', desc: '', args: []);
+  }
+
+  /// `Date`
+  String get Date {
+    return Intl.message('Date', name: 'Date', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

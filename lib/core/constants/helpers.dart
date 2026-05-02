@@ -1,3 +1,4 @@
+import 'package:edu_hub/features/fees/view/pages/fees_screen.dart';
 import 'package:edu_hub/features/home/model/ai_services_model.dart';
 import 'package:edu_hub/features/onboarding/model/onboarding_page_model.dart';
 import 'package:edu_hub/features/home/model/student_services_model.dart';
@@ -26,61 +27,61 @@ List<StudentServicesModel> getStudentServicesList(BuildContext context) => [
     title: context.text.AcademicResults,
     icon: CupertinoIcons.doc_text,
     color: kAcademicResultsColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.UniversityMail,
     icon: CupertinoIcons.mail,
     color: kUniversityMailColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.Fees,
     icon: CupertinoIcons.money_dollar_circle,
     color: kFeesColor,
-    onTap: () {},
+    route: FeesScreen.routeName,
   ),
   StudentServicesModel(
     title: context.text.MilitaryEducation,
     icon: CupertinoIcons.shield,
     color: kMilitaryEducationColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.Specialization,
     icon: CupertinoIcons.bookmark,
     color: kSpecializationColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.ElectiveCourses,
     icon: CupertinoIcons.book,
     color: kElectiveCoursesColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.MyCourses,
     icon: CupertinoIcons.book_circle,
     color: kMyCoursesColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.Schedules,
     icon: CupertinoIcons.calendar,
     color: kSchedulesColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.StudentHospital,
     icon: CupertinoIcons.heart,
     color: kStudentHospitalColor,
-    onTap: () {},
+    route: '',
   ),
   StudentServicesModel(
     title: context.text.Services,
     icon: CupertinoIcons.gear,
     color: kServicesColor,
-    onTap: () {},
+    route: '',
   ),
 ];
 

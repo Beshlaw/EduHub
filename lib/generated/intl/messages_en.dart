@@ -22,6 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "AI": MessageLookupByLibrary.simpleMessage("AI"),
     "AIAssistant": MessageLookupByLibrary.simpleMessage("AI Assistant"),
     "AILearning": MessageLookupByLibrary.simpleMessage("AI Learning"),
     "AIPOWERED": MessageLookupByLibrary.simpleMessage("AI POWERED"),
@@ -30,6 +31,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "AcademicAchievements": MessageLookupByLibrary.simpleMessage(
       "Academic Achievements",
     ),
+    "AcademicFees": MessageLookupByLibrary.simpleMessage("Academic Fees"),
     "AcademicResults": MessageLookupByLibrary.simpleMessage("Academic Results"),
     "Alreadyhaveanaccount": MessageLookupByLibrary.simpleMessage(
       "Already have an account?",
@@ -49,6 +51,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "Assistant": MessageLookupByLibrary.simpleMessage("Assistant"),
     "AutoGrading": MessageLookupByLibrary.simpleMessage("Auto Grading"),
+    "BacktoHome": MessageLookupByLibrary.simpleMessage("Back to Home"),
     "BacktoLogin": MessageLookupByLibrary.simpleMessage("Back to Login"),
     "Cancel": MessageLookupByLibrary.simpleMessage("Cancel"),
     "ChangePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
@@ -76,6 +79,7 @@ class MessageLookup extends MessageLookupByLibrary {
           "Contains 3 multiple choice and 2 essay questions",
         ),
     "Continue": MessageLookupByLibrary.simpleMessage("Continue"),
+    "Correct": MessageLookupByLibrary.simpleMessage("Correct"),
     "Country": MessageLookupByLibrary.simpleMessage("Country"),
     "CreateAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
     "CreateNewAccount": MessageLookupByLibrary.simpleMessage(
@@ -85,11 +89,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "CreateSummary": MessageLookupByLibrary.simpleMessage("Create Summary"),
     "CurrentPassword": MessageLookupByLibrary.simpleMessage("Current Password"),
     "Dakahlia": MessageLookupByLibrary.simpleMessage("Dakahlia"),
+    "Date": MessageLookupByLibrary.simpleMessage("Date"),
     "Department": MessageLookupByLibrary.simpleMessage("Department"),
     "Donthaveanaccount": MessageLookupByLibrary.simpleMessage(
       "Don\'t have an account?",
     ),
     "Duration": MessageLookupByLibrary.simpleMessage("Duration"),
+    "EGP": MessageLookupByLibrary.simpleMessage("EGP"),
     "Easilyviewyourgrades": MessageLookupByLibrary.simpleMessage(
       "Easily view your grades, courses, schedules, and exam results in one organized place.",
     ),
@@ -131,7 +137,9 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage(
           "Essay answers are automatically evaluated",
         ),
+    "Excellent": MessageLookupByLibrary.simpleMessage("Excellent"),
     "Faculty": MessageLookupByLibrary.simpleMessage("Faculty"),
+    "Fair": MessageLookupByLibrary.simpleMessage("Fair"),
     "Fees": MessageLookupByLibrary.simpleMessage("Fees"),
     "Fillinthedetailsbelowtocreateyouraccount":
         MessageLookupByLibrary.simpleMessage(
@@ -141,6 +149,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "Forgotpasswordq": MessageLookupByLibrary.simpleMessage("Forgot password?"),
     "FullName": MessageLookupByLibrary.simpleMessage("Full Name"),
     "GetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
+    "Good": MessageLookupByLibrary.simpleMessage("Good"),
     "Government": MessageLookupByLibrary.simpleMessage("Government"),
     "GuardianInformation": MessageLookupByLibrary.simpleMessage(
       "Guardian Information",
@@ -176,17 +185,22 @@ class MessageLookup extends MessageLookupByLibrary {
     "NewPassword": MessageLookupByLibrary.simpleMessage("New Password"),
     "Next": MessageLookupByLibrary.simpleMessage("Next"),
     "NextStep": MessageLookupByLibrary.simpleMessage("Next Step"),
+    "NotPaid": MessageLookupByLibrary.simpleMessage("Not Paid"),
     "NovaAI": MessageLookupByLibrary.simpleMessage("Nova AI"),
+    "OutOf": MessageLookupByLibrary.simpleMessage("out of"),
+    "Paid": MessageLookupByLibrary.simpleMessage("Paid"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "PasswordSaved": MessageLookupByLibrary.simpleMessage("Password Saved"),
     "PasswordSettings": MessageLookupByLibrary.simpleMessage(
       "Password Settings",
     ),
+    "PayUnpaidFees": MessageLookupByLibrary.simpleMessage("Pay Unpaid Fees"),
     "PersonalData": MessageLookupByLibrary.simpleMessage("Personal Data"),
     "PersonalInformation": MessageLookupByLibrary.simpleMessage(
       "Personal Information",
     ),
     "PhoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "Poor": MessageLookupByLibrary.simpleMessage("Poor"),
     "Previous": MessageLookupByLibrary.simpleMessage("Previous"),
     "Profile": MessageLookupByLibrary.simpleMessage("Profile"),
     "ProfilePicture": MessageLookupByLibrary.simpleMessage("Profile Picture"),
@@ -195,6 +209,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Question Navigation",
     ),
     "Questionnaire": MessageLookupByLibrary.simpleMessage("Questionnaire"),
+    "QuizCompleted": MessageLookupByLibrary.simpleMessage("Quiz Completed!"),
     "QuizInstructions": MessageLookupByLibrary.simpleMessage(
       "Quiz Instructions",
     ),
@@ -206,12 +221,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "Re-enter your new password",
     ),
     "Religion": MessageLookupByLibrary.simpleMessage("Religion"),
+    "Remaining": MessageLookupByLibrary.simpleMessage("Remaining"),
     "Rememberme": MessageLookupByLibrary.simpleMessage("Remember me?"),
     "ResendCode": MessageLookupByLibrary.simpleMessage("Resend Code"),
     "ResetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
+    "RetakeQuiz": MessageLookupByLibrary.simpleMessage("Retake Quiz"),
     "Save": MessageLookupByLibrary.simpleMessage("Save"),
     "SaveChanges": MessageLookupByLibrary.simpleMessage("Save Changes"),
     "Schedules": MessageLookupByLibrary.simpleMessage("Schedules"),
+    "Score": MessageLookupByLibrary.simpleMessage("Score"),
     "SendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "SendResetLink": MessageLookupByLibrary.simpleMessage("Send Reset Link"),
     "Services": MessageLookupByLibrary.simpleMessage("Services"),
@@ -239,6 +257,8 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage(
           "Tip: Your answer will be automatically graded by AI",
         ),
+    "TotalFees": MessageLookupByLibrary.simpleMessage("Total Fees"),
+    "TotalPaid": MessageLookupByLibrary.simpleMessage("Total Paid"),
     "TotalPoints": MessageLookupByLibrary.simpleMessage("Total Points"),
     "TotalQuestions": MessageLookupByLibrary.simpleMessage("Total Questions"),
     "TrackYour": MessageLookupByLibrary.simpleMessage("Track Your"),
@@ -249,6 +269,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "UNIVERSITY PORTAL",
     ),
     "UniversityMail": MessageLookupByLibrary.simpleMessage("University Mail"),
+    "Unpaid": MessageLookupByLibrary.simpleMessage("Unpaid"),
     "UseAItoolstohelp": MessageLookupByLibrary.simpleMessage(
       "Use AI tools to help you study, summarize lessons, and answer your academic questions instantly.",
     ),
@@ -273,6 +294,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "YourNewPasswordhasbeenSavedSuccessfuly":
         MessageLookupByLibrary.simpleMessage(
           "Your New Password has been Saved Successfully",
+        ),
+    "Youranswershavebeengradedsuccessfully":
+        MessageLookupByLibrary.simpleMessage(
+          "Your answers have been graded successfully!",
         ),
     "Yoursmartacademic": MessageLookupByLibrary.simpleMessage(
       "Your smart academic hub for managing your university life. Access everything you need in one place.",
