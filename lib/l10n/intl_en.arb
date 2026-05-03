@@ -180,5 +180,6 @@
     "PaySelectedFees": "Pay Selected Fees",
     "SelectedFees": "Selected Fees:",
     "TotalAmount": "Total Amount:",
-    "Selectfeestopay": "Select fees to pay"
+    "Selectfeestopay": "Select fees to pay",
+    "RegenerateCode": "Regenerate Code"
 }

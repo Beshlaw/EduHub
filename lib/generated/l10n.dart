@@ -1457,6 +1457,16 @@ class S {
       args: [],
     );
   }
+
+  /// `Regenerate Code`
+  String get RegenerateCode {
+    return Intl.message(
+      'Regenerate Code',
+      name: 'RegenerateCode',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

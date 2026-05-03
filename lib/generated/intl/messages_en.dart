@@ -228,6 +228,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "Reenteryournewpassword": MessageLookupByLibrary.simpleMessage(
       "Re-enter your new password",
     ),
+    "RegenerateCode": MessageLookupByLibrary.simpleMessage("Regenerate Code"),
     "Religion": MessageLookupByLibrary.simpleMessage("Religion"),
     "Remaining": MessageLookupByLibrary.simpleMessage("Remaining"),
     "Rememberme": MessageLookupByLibrary.simpleMessage("Remember me?"),
