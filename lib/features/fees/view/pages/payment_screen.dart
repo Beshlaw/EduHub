@@ -36,7 +36,13 @@ class PaymentScreen extends StatelessWidget {
             if (state is PaymentFeesSelect) {
               return PaymentFeesSelectBody(
                 onPressed: () {
-                  context.read<PaymentCubit>().screenChangerForward();
+                  if (context.read<PaymentCubit>().selectedFees.isEmpty) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(content: Text(context.text.SelectAtLeastOneFee)),
+                    );
+                  } else {
+                    context.read<PaymentCubit>().screenChangerForward();
+                  }
                 },
               );
             } else if (state is PaymentMethodSelect) {

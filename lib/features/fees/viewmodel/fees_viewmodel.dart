@@ -38,6 +38,7 @@ class FeesViewModel {
         title: 'Fourth Year',
         year: '2024-2025',
         amount: 6500,
+        id: 1,
       ),
       AcademicFeeModel(
         isPaid: true,
@@ -45,6 +46,7 @@ class FeesViewModel {
         year: '2023-2024',
         amount: 6000,
         paidDate: '15/09/2023',
+        id: 2,
       ),
     ];
   }

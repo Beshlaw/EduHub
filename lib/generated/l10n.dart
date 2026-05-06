@@ -1467,6 +1467,16 @@ class S {
       args: [],
     );
   }
+
+  /// `Select at least one fee to proceed with payment`
+  String get SelectAtLeastOneFee {
+    return Intl.message(
+      'Select at least one fee to proceed with payment',
+      name: 'SelectAtLeastOneFee',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

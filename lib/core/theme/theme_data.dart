@@ -7,6 +7,28 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 ThemeData getAppTheme(BuildContext context) {
   return ThemeData(
     scaffoldBackgroundColor: kFrameBackground,
+    radioTheme: RadioThemeData(
+      fillColor: WidgetStateProperty.resolveWith(
+        (states) =>
+            states.contains(WidgetState.selected) ? kPrimaryColor : null,
+      ),
+    ),
+    snackBarTheme: SnackBarThemeData(
+      backgroundColor: kPrimaryColor,
+      contentTextStyle: context.textTheme.bodyMedium!.copyWith(
+        color: kFrameBackground,
+      ),
+    ),
+    checkboxTheme: CheckboxThemeData(
+      checkColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected) ? kWhite : null,
+      ),
+      fillColor: WidgetStateProperty.resolveWith(
+        (states) =>
+            states.contains(WidgetState.selected) ? kPrimaryColor : null,
+      ),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(4.r)),
+    ),
     drawerTheme: DrawerThemeData(backgroundColor: kWhite),
     appBarTheme: AppBarThemeData(
       elevation: .6,

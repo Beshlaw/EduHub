@@ -1,10 +1,8 @@
 class StringsConstants {
- static const Map<String, String> en = {
-   'appName': 'My App',
- };
-
-
- static const Map<String, String> ar = {
-   'appName': 'تطبيقي',
- };
+  static String paymentMethod1 = 'Fawry';
+  static String paymentMethod2 = 'Credit Card';
+  static String paymentMethod3 = 'Instapay';
+  static String paymentMethoddes1 = 'Pay via any Fawry outlet';
+  static String paymentMethoddes2 = 'Credit or Debit Card';
+  static String paymentMethoddes3 = 'Fast bank transfer';
 }

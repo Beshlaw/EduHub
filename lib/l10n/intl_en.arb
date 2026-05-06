@@ -181,5 +181,6 @@
     "SelectedFees": "Selected Fees:",
     "TotalAmount": "Total Amount:",
     "Selectfeestopay": "Select fees to pay",
-    "RegenerateCode": "Regenerate Code"
+    "RegenerateCode": "Regenerate Code",
+    "SelectAtLeastOneFee": "Select at least one fee to proceed with payment"
 }

@@ -5,8 +5,9 @@ class AcademicFeeModel {
     required this.year,
     required this.amount,
     this.paidDate,
+    required this.id,
   });
-
+  final int id;
   final bool isPaid;
   final String title;
   final String year;

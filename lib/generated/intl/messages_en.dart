@@ -239,6 +239,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "SaveChanges": MessageLookupByLibrary.simpleMessage("Save Changes"),
     "Schedules": MessageLookupByLibrary.simpleMessage("Schedules"),
     "Score": MessageLookupByLibrary.simpleMessage("Score"),
+    "SelectAtLeastOneFee": MessageLookupByLibrary.simpleMessage(
+      "Select at least one fee to proceed with payment",
+    ),
     "SelectedFees": MessageLookupByLibrary.simpleMessage("Selected Fees:"),
     "Selectfeestopay": MessageLookupByLibrary.simpleMessage(
       "Select fees to pay",
