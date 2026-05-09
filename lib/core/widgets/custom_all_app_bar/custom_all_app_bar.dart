@@ -7,8 +7,18 @@ import 'package:edu_hub/core/routing/routes_manager.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-AppBar customAllAppBar(BuildContext context, String title) {
+AppBar customAllAppBar(
+  BuildContext context,
+  String title, {
+  void Function()? onPressed,
+}) {
   return AppBar(
+    leading: onPressed == null
+        ? null
+        : IconButton(
+            onPressed: onPressed,
+            icon: const Icon(Icons.arrow_back, color: kPrimaryColor),
+          ),
     title: Text(
       title,
       style: context.textTheme.headlineLarge!.copyWith(color: kTitleText),

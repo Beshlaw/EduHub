@@ -182,5 +182,17 @@
     "TotalAmount": "Total Amount:",
     "Selectfeestopay": "Select fees to pay",
     "RegenerateCode": "Regenerate Code",
-    "SelectAtLeastOneFee": "Select at least one fee to proceed with payment"
+    "SelectAtLeastOneFee": "Select at least one fee to proceed with payment",
+    "AcademeicResults": "Academic Results",
+    "Results": "Results",
+    "Choosethetypeofresultsyouwanttoview": "Choose the type of results you want to view",
+    "PracticalOral": "Practical & Oral",
+    "Viewyouracademicresultsforallacademicyears": "View your academic results for all academic years",
+    "Viewyourpracticalandoralexamresults": "View your practical and oral exam results",
+    "Viewyourelectronicexamresults": "View your electronic exam results",
+    "ElectronicExamsResults": "Electronic Exams Results",
+    "Rating": "Rating",
+    "Grade": "Grade",
+    "Course": "Course",
+    "Resultsnotpublishedyet": "Results not published yet"
 }

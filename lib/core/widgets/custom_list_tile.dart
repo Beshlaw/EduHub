@@ -22,7 +22,7 @@ class CustomListTile extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        HomeIconBox(color: color, icon: icon),
+        KIconBox(color: color, icon: icon),
         Gap(AppPadding.as8),
         Flexible(
           child: Column(

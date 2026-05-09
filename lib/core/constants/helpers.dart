@@ -1,3 +1,4 @@
+import 'package:edu_hub/features/academic_results/view/pages/academic_results_screen.dart';
 import 'package:edu_hub/features/fees/view/pages/fees_screen.dart';
 import 'package:edu_hub/features/home/model/ai_services_model.dart';
 import 'package:edu_hub/features/onboarding/model/onboarding_page_model.dart';
@@ -27,7 +28,7 @@ List<StudentServicesModel> getStudentServicesList(BuildContext context) => [
     title: context.text.AcademicResults,
     icon: CupertinoIcons.doc_text,
     color: kAcademicResultsColor,
-    route: '',
+    route: AcademicresultsScreen.routeName,
   ),
   StudentServicesModel(
     title: context.text.UniversityMail,

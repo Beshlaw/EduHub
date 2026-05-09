@@ -2,8 +2,8 @@ import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:flutter/cupertino.dart';
 
-class HomeIconBox extends StatelessWidget {
-  const HomeIconBox({super.key, required this.color, required this.icon});
+class KIconBox extends StatelessWidget {
+  const KIconBox({super.key, required this.color, required this.icon});
   final Color color;
   final IconData icon;
 

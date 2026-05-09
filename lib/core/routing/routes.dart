@@ -1,4 +1,6 @@
 import 'package:edu_hub/features/academic_achievements/view/pages/academic_achievements_screen.dart';
+import 'package:edu_hub/features/academic_results/view/pages/academic_results_screen.dart';
+import 'package:edu_hub/features/academic_results/viewmodel/academic_result_cubit.dart';
 import 'package:edu_hub/features/ai_assistant/view/pages/ai_assistant_screen.dart';
 import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
@@ -76,6 +78,10 @@ class Routes {
     PaymentScreen.routeName: () => BlocProvider(
       create: (context) => PaymentCubit(),
       child: PaymentScreen(),
+    ),
+    AcademicresultsScreen.routeName: () => BlocProvider(
+      create: (context) => AcademicResultCubit(),
+      child: AcademicresultsScreen(),
     ),
   };
 }

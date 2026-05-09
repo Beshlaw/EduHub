@@ -28,6 +28,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "AIPOWERED": MessageLookupByLibrary.simpleMessage("AI POWERED"),
     "AITools": MessageLookupByLibrary.simpleMessage("AI Tools"),
     "ANALYTICS": MessageLookupByLibrary.simpleMessage("ANALYTICS"),
+    "AcademeicResults": MessageLookupByLibrary.simpleMessage(
+      "Academic Results",
+    ),
     "AcademicAchievements": MessageLookupByLibrary.simpleMessage(
       "Academic Achievements",
     ),
@@ -62,6 +65,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "Choosefromtheservices": MessageLookupByLibrary.simpleMessage(
       "Choose from the services below to access your academic information and manage your account",
     ),
+    "Choosethetypeofresultsyouwanttoview": MessageLookupByLibrary.simpleMessage(
+      "Choose the type of results you want to view",
+    ),
     "City": MessageLookupByLibrary.simpleMessage("City"),
     "Completethequizwithinthe": MessageLookupByLibrary.simpleMessage(
       "Complete the quiz within the time limit and submit your answers",
@@ -81,6 +87,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "Continue": MessageLookupByLibrary.simpleMessage("Continue"),
     "Correct": MessageLookupByLibrary.simpleMessage("Correct"),
     "Country": MessageLookupByLibrary.simpleMessage("Country"),
+    "Course": MessageLookupByLibrary.simpleMessage("Course"),
     "CreateAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
     "CreateNewAccount": MessageLookupByLibrary.simpleMessage(
       "Create New Account",
@@ -102,6 +109,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "EduHub": MessageLookupByLibrary.simpleMessage("EduHub"),
     "Egypt": MessageLookupByLibrary.simpleMessage("Egypt"),
     "ElectiveCourses": MessageLookupByLibrary.simpleMessage("Elective Courses"),
+    "ElectronicExamsResults": MessageLookupByLibrary.simpleMessage(
+      "Electronic Exams Results",
+    ),
     "Email": MessageLookupByLibrary.simpleMessage("Email"),
     "Entercurrentpassword": MessageLookupByLibrary.simpleMessage(
       "Enter current password",
@@ -152,6 +162,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "GetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
     "Good": MessageLookupByLibrary.simpleMessage("Good"),
     "Government": MessageLookupByLibrary.simpleMessage("Government"),
+    "Grade": MessageLookupByLibrary.simpleMessage("Grade"),
     "GuardianInformation": MessageLookupByLibrary.simpleMessage(
       "Guardian Information",
     ),
@@ -209,6 +220,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "PhoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
     "Poor": MessageLookupByLibrary.simpleMessage("Poor"),
+    "PracticalOral": MessageLookupByLibrary.simpleMessage("Practical & Oral"),
     "Previous": MessageLookupByLibrary.simpleMessage("Previous"),
     "Profile": MessageLookupByLibrary.simpleMessage("Profile"),
     "ProfilePicture": MessageLookupByLibrary.simpleMessage("Profile Picture"),
@@ -222,6 +234,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Quiz Instructions",
     ),
     "Quizzes": MessageLookupByLibrary.simpleMessage("Quizzes"),
+    "Rating": MessageLookupByLibrary.simpleMessage("Rating"),
     "Reenterpassword": MessageLookupByLibrary.simpleMessage(
       "Re-enter password",
     ),
@@ -234,6 +247,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "Rememberme": MessageLookupByLibrary.simpleMessage("Remember me?"),
     "ResendCode": MessageLookupByLibrary.simpleMessage("Resend Code"),
     "ResetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
+    "Results": MessageLookupByLibrary.simpleMessage("Results"),
+    "Resultsnotpublishedyet": MessageLookupByLibrary.simpleMessage(
+      "Results not published yet",
+    ),
     "RetakeQuiz": MessageLookupByLibrary.simpleMessage("Retake Quiz"),
     "Save": MessageLookupByLibrary.simpleMessage("Save"),
     "SaveChanges": MessageLookupByLibrary.simpleMessage("Save Changes"),
@@ -293,6 +310,16 @@ class MessageLookup extends MessageLookupByLibrary {
     "Username": MessageLookupByLibrary.simpleMessage("Username"),
     "VaccineData": MessageLookupByLibrary.simpleMessage("Vaccine Data"),
     "Verify": MessageLookupByLibrary.simpleMessage("Verify"),
+    "Viewyouracademicresultsforallacademicyears":
+        MessageLookupByLibrary.simpleMessage(
+          "View your academic results for all academic years",
+        ),
+    "Viewyourelectronicexamresults": MessageLookupByLibrary.simpleMessage(
+      "View your electronic exam results",
+    ),
+    "Viewyourpracticalandoralexamresults": MessageLookupByLibrary.simpleMessage(
+      "View your practical and oral exam results",
+    ),
     "Welcometo": MessageLookupByLibrary.simpleMessage("Welcome to"),
     "WelcometoStudentPortal": MessageLookupByLibrary.simpleMessage(
       "Welcome to Student Portal",

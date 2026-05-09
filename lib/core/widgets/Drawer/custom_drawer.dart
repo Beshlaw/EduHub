@@ -65,7 +65,7 @@ class DrawerListGenerator extends StatelessWidget {
               return;
             }
           },
-          leading: HomeIconBox(
+          leading: KIconBox(
             color: withColor ? list[index].color : kPrimaryColor,
             icon: list[index].icon,
           ),

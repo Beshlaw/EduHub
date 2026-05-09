@@ -28,7 +28,7 @@ class StudentServiceContainer extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              HomeIconBox(
+              KIconBox(
                 color: studentServices.color,
                 icon: studentServices.icon,
               ),

@@ -1477,6 +1477,106 @@ class S {
       args: [],
     );
   }
+
+  /// `Academic Results`
+  String get AcademeicResults {
+    return Intl.message(
+      'Academic Results',
+      name: 'AcademeicResults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Results`
+  String get Results {
+    return Intl.message('Results', name: 'Results', desc: '', args: []);
+  }
+
+  /// `Choose the type of results you want to view`
+  String get Choosethetypeofresultsyouwanttoview {
+    return Intl.message(
+      'Choose the type of results you want to view',
+      name: 'Choosethetypeofresultsyouwanttoview',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Practical & Oral`
+  String get PracticalOral {
+    return Intl.message(
+      'Practical & Oral',
+      name: 'PracticalOral',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View your academic results for all academic years`
+  String get Viewyouracademicresultsforallacademicyears {
+    return Intl.message(
+      'View your academic results for all academic years',
+      name: 'Viewyouracademicresultsforallacademicyears',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View your practical and oral exam results`
+  String get Viewyourpracticalandoralexamresults {
+    return Intl.message(
+      'View your practical and oral exam results',
+      name: 'Viewyourpracticalandoralexamresults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View your electronic exam results`
+  String get Viewyourelectronicexamresults {
+    return Intl.message(
+      'View your electronic exam results',
+      name: 'Viewyourelectronicexamresults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Electronic Exams Results`
+  String get ElectronicExamsResults {
+    return Intl.message(
+      'Electronic Exams Results',
+      name: 'ElectronicExamsResults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Rating`
+  String get Rating {
+    return Intl.message('Rating', name: 'Rating', desc: '', args: []);
+  }
+
+  /// `Grade`
+  String get Grade {
+    return Intl.message('Grade', name: 'Grade', desc: '', args: []);
+  }
+
+  /// `Course`
+  String get Course {
+    return Intl.message('Course', name: 'Course', desc: '', args: []);
+  }
+
+  /// `Results not published yet`
+  String get Resultsnotpublishedyet {
+    return Intl.message(
+      'Results not published yet',
+      name: 'Resultsnotpublishedyet',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
