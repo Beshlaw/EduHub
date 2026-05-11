@@ -194,5 +194,13 @@
     "Rating": "Rating",
     "Grade": "Grade",
     "Course": "Course",
-    "Resultsnotpublishedyet": "Results not published yet"
+    "Resultsnotpublishedyet": "Results not published yet",
+    "AttendanceDays": "Attendance Days",
+    "Days": "Days",
+    "TotalGrades": "Total Grades",
+    "SessionAttendance": "Session Attendance",
+    "CompletedQuizzes": "Completed Quizzes",
+    "OverallProgress": "Overall Progress",
+    "RemainingQuizzes": "Remaining Quizzes",
+    "CurrentCourses": "Current Courses"
 }

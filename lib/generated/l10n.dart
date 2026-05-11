@@ -1577,6 +1577,81 @@ class S {
       args: [],
     );
   }
+
+  /// `Attendance Days`
+  String get AttendanceDays {
+    return Intl.message(
+      'Attendance Days',
+      name: 'AttendanceDays',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Days`
+  String get Days {
+    return Intl.message('Days', name: 'Days', desc: '', args: []);
+  }
+
+  /// `Total Grades`
+  String get TotalGrades {
+    return Intl.message(
+      'Total Grades',
+      name: 'TotalGrades',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Session Attendance`
+  String get SessionAttendance {
+    return Intl.message(
+      'Session Attendance',
+      name: 'SessionAttendance',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Completed Quizzes`
+  String get CompletedQuizzes {
+    return Intl.message(
+      'Completed Quizzes',
+      name: 'CompletedQuizzes',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Overall Progress`
+  String get OverallProgress {
+    return Intl.message(
+      'Overall Progress',
+      name: 'OverallProgress',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Remaining Quizzes`
+  String get RemainingQuizzes {
+    return Intl.message(
+      'Remaining Quizzes',
+      name: 'RemainingQuizzes',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Current Courses`
+  String get CurrentCourses {
+    return Intl.message(
+      'Current Courses',
+      name: 'CurrentCourses',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

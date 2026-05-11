@@ -25,8 +25,8 @@ import 'package:edu_hub/features/smart_summaries/view/pages/smart_summaries_scre
 import 'package:edu_hub/features/smart_summaries/viewmodel/smart_summaries_cubit.dart';
 import 'package:edu_hub/features/splash/view/pages/splash_screen.dart';
 import 'package:edu_hub/features/splash/viewmodel/splash_cubit.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter/material.dart';
 
 class Routes {
   static Map<String, Widget Function()> routes = {
