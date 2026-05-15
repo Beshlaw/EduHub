@@ -202,5 +202,16 @@
     "CompletedQuizzes": "Completed Quizzes",
     "OverallProgress": "Overall Progress",
     "RemainingQuizzes": "Remaining Quizzes",
-    "CurrentCourses": "Current Courses"
+    "CurrentCourses": "Current Courses",
+    "FullNameisrequired": "Full Name is required",
+    "NationalIDisrequired": "National ID is required",
+    "Emailisrequired": "Email is required",
+    "Pleaseenteravalidemail": "Please enter a valid email",
+    "Passwordisrequired": "Password is required",
+    "PhoneNumberisrequired": "Phone Number is required",
+    "Pleaseenteravalidphonenumber": "Please enter a valid phone number",
+    "Countryisrequired": "Country is required",
+    "Governmentisrequired": "Government is required",
+    "Cityisrequired": "City is required",
+    "Religionisrequired": "Religion is required"
 }

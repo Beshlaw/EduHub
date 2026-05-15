@@ -70,6 +70,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Choose the type of results you want to view",
     ),
     "City": MessageLookupByLibrary.simpleMessage("City"),
+    "Cityisrequired": MessageLookupByLibrary.simpleMessage("City is required"),
     "CompletedQuizzes": MessageLookupByLibrary.simpleMessage(
       "Completed Quizzes",
     ),
@@ -91,6 +92,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "Continue": MessageLookupByLibrary.simpleMessage("Continue"),
     "Correct": MessageLookupByLibrary.simpleMessage("Correct"),
     "Country": MessageLookupByLibrary.simpleMessage("Country"),
+    "Countryisrequired": MessageLookupByLibrary.simpleMessage(
+      "Country is required",
+    ),
     "Course": MessageLookupByLibrary.simpleMessage("Course"),
     "CreateAccount": MessageLookupByLibrary.simpleMessage("Create Account"),
     "CreateNewAccount": MessageLookupByLibrary.simpleMessage(
@@ -119,6 +123,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Electronic Exams Results",
     ),
     "Email": MessageLookupByLibrary.simpleMessage("Email"),
+    "Emailisrequired": MessageLookupByLibrary.simpleMessage(
+      "Email is required",
+    ),
     "Entercurrentpassword": MessageLookupByLibrary.simpleMessage(
       "Enter current password",
     ),
@@ -165,9 +172,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "ForgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password"),
     "Forgotpasswordq": MessageLookupByLibrary.simpleMessage("Forgot password?"),
     "FullName": MessageLookupByLibrary.simpleMessage("Full Name"),
+    "FullNameisrequired": MessageLookupByLibrary.simpleMessage(
+      "Full Name is required",
+    ),
     "GetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
     "Good": MessageLookupByLibrary.simpleMessage("Good"),
     "Government": MessageLookupByLibrary.simpleMessage("Government"),
+    "Governmentisrequired": MessageLookupByLibrary.simpleMessage(
+      "Government is required",
+    ),
     "Grade": MessageLookupByLibrary.simpleMessage("Grade"),
     "GuardianInformation": MessageLookupByLibrary.simpleMessage(
       "Guardian Information",
@@ -199,6 +212,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "NameinArabic": MessageLookupByLibrary.simpleMessage("Name in Arabic"),
     "NameinEnglish": MessageLookupByLibrary.simpleMessage("Name in English"),
     "NationalID": MessageLookupByLibrary.simpleMessage("National ID"),
+    "NationalIDisrequired": MessageLookupByLibrary.simpleMessage(
+      "National ID is required",
+    ),
     "Nationality": MessageLookupByLibrary.simpleMessage("Nationality"),
     "NewPassword": MessageLookupByLibrary.simpleMessage("New Password"),
     "Next": MessageLookupByLibrary.simpleMessage("Next"),
@@ -213,6 +229,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "PasswordSettings": MessageLookupByLibrary.simpleMessage(
       "Password Settings",
     ),
+    "Passwordisrequired": MessageLookupByLibrary.simpleMessage(
+      "Password is required",
+    ),
     "Pay": MessageLookupByLibrary.simpleMessage("Pay"),
     "PaySelectedFees": MessageLookupByLibrary.simpleMessage(
       "Pay Selected Fees",
@@ -226,6 +245,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "Personal Information",
     ),
     "PhoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "PhoneNumberisrequired": MessageLookupByLibrary.simpleMessage(
+      "Phone Number is required",
+    ),
+    "Pleaseenteravalidemail": MessageLookupByLibrary.simpleMessage(
+      "Please enter a valid email",
+    ),
+    "Pleaseenteravalidphonenumber": MessageLookupByLibrary.simpleMessage(
+      "Please enter a valid phone number",
+    ),
     "Poor": MessageLookupByLibrary.simpleMessage("Poor"),
     "PracticalOral": MessageLookupByLibrary.simpleMessage("Practical & Oral"),
     "Previous": MessageLookupByLibrary.simpleMessage("Previous"),
@@ -250,6 +278,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "RegenerateCode": MessageLookupByLibrary.simpleMessage("Regenerate Code"),
     "Religion": MessageLookupByLibrary.simpleMessage("Religion"),
+    "Religionisrequired": MessageLookupByLibrary.simpleMessage(
+      "Religion is required",
+    ),
     "Remaining": MessageLookupByLibrary.simpleMessage("Remaining"),
     "RemainingQuizzes": MessageLookupByLibrary.simpleMessage(
       "Remaining Quizzes",

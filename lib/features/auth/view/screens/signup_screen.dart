@@ -1,4 +1,4 @@
-import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
+import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:edu_hub/features/auth/view/widgets/auth_header.dart';
 import 'package:edu_hub/core/widgets/language_floating_button.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
@@ -30,7 +30,7 @@ class SignupScreen extends StatelessWidget {
                         context.text.Fillinthedetailsbelowtocreateyouraccount,
                   ),
                   Gap(AppHeights.as24),
-                  BlocBuilder<SignupNavigatorCounterCubit, int>(
+                  BlocBuilder<SignUpCubit, SignUpState>(
                     builder: (context, state) {
                       return SignupIndicator(
                         steps: [
@@ -38,7 +38,6 @@ class SignupScreen extends StatelessWidget {
                           context.text.GuardianInformation,
                           context.text.CreatePassword,
                         ],
-                        currentPage: state,
                       );
                     },
                   ),

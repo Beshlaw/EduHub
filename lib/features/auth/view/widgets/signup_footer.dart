@@ -20,7 +20,6 @@ class SignupFooter extends StatelessWidget {
         AccountQuestion(
           onPressed: () {
             RoutesManager.toReplace(context, LoginScreen.routeName);
-            context.signupNavigator.reset();
           },
           question: context.text.Alreadyhaveanaccount,
           answer: context.text.Login,

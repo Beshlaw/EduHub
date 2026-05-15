@@ -1652,6 +1652,116 @@ class S {
       args: [],
     );
   }
+
+  /// `Full Name is required`
+  String get FullNameisrequired {
+    return Intl.message(
+      'Full Name is required',
+      name: 'FullNameisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `National ID is required`
+  String get NationalIDisrequired {
+    return Intl.message(
+      'National ID is required',
+      name: 'NationalIDisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Email is required`
+  String get Emailisrequired {
+    return Intl.message(
+      'Email is required',
+      name: 'Emailisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter a valid email`
+  String get Pleaseenteravalidemail {
+    return Intl.message(
+      'Please enter a valid email',
+      name: 'Pleaseenteravalidemail',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password is required`
+  String get Passwordisrequired {
+    return Intl.message(
+      'Password is required',
+      name: 'Passwordisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Phone Number is required`
+  String get PhoneNumberisrequired {
+    return Intl.message(
+      'Phone Number is required',
+      name: 'PhoneNumberisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter a valid phone number`
+  String get Pleaseenteravalidphonenumber {
+    return Intl.message(
+      'Please enter a valid phone number',
+      name: 'Pleaseenteravalidphonenumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Country is required`
+  String get Countryisrequired {
+    return Intl.message(
+      'Country is required',
+      name: 'Countryisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Government is required`
+  String get Governmentisrequired {
+    return Intl.message(
+      'Government is required',
+      name: 'Governmentisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `City is required`
+  String get Cityisrequired {
+    return Intl.message(
+      'City is required',
+      name: 'Cityisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Religion is required`
+  String get Religionisrequired {
+    return Intl.message(
+      'Religion is required',
+      name: 'Religionisrequired',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

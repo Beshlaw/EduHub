@@ -5,8 +5,7 @@ import 'package:edu_hub/features/ai_assistant/view/pages/ai_assistant_screen.dar
 import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
 import 'package:edu_hub/features/auth/view/screens/signup_screen.dart';
 import 'package:edu_hub/features/auth/viewmodel/login/login_cubit.dart';
-import 'package:edu_hub/features/auth/viewmodel/signup/signup_navigator_counter_cubit.dart';
-import 'package:edu_hub/features/auth/viewmodel/signup/signup_submit_cubit.dart';
+import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:edu_hub/features/fees/view/pages/fees_screen.dart';
 import 'package:edu_hub/features/fees/view/pages/payment_screen.dart';
 import 'package:edu_hub/features/fees/viewmodel/payment/payment_cubit.dart';
@@ -40,10 +39,7 @@ class Routes {
       child: const LoginScreen(),
     ),
     SignupScreen.routeName: () => MultiBlocProvider(
-      providers: [
-        BlocProvider(create: (context) => SignupNavigatorCounterCubit()),
-        BlocProvider(create: (context) => SignupSubmitCubit()),
-      ],
+      providers: [BlocProvider(create: (context) => SignUpCubit())],
       child: const SignupScreen(),
     ),
     ForgetPasswordScreen.routeName: () => BlocProvider(

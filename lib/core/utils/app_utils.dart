@@ -3,6 +3,10 @@ class AppUtils {
     return RegExp(r'^[^@]+@[^@]+.[^@]+').hasMatch(email);
   }
 
+  static bool isEgyptianPhoneValid(String phone) {
+    return RegExp(r'^01[0125][0-9]{8}$').hasMatch(phone);
+  }
+
   static bool hasLowerCase(String password) {
     return RegExp(r'^(?=.*[a-z])').hasMatch(password);
   }

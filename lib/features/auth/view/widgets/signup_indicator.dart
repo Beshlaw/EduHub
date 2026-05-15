@@ -1,17 +1,14 @@
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
+import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SignupIndicator extends StatelessWidget {
-  const SignupIndicator({
-    super.key,
-    required this.steps,
-    required this.currentPage,
-  });
+  const SignupIndicator({super.key, required this.steps});
   final List<String> steps;
-  final int currentPage;
   @override
   Widget build(BuildContext context) {
     return Wrap(
@@ -20,14 +17,20 @@ class SignupIndicator extends StatelessWidget {
       runSpacing: AppPadding.as8,
       children: List.generate(
         steps.length,
-        (index) => InkWell(
+        (index) => GestureDetector(
           onTap: () {
-            context.signupNavigator.setPage(index);
+            context.read<SignUpCubit>().toggleChange(steps[index]);
           },
           child: SignupIndicatorItem(
             step: steps[index],
             number: index + 1,
-            isActive: currentPage == index,
+            isActive:
+                context.read<SignUpCubit>().state.runtimeType ==
+                (index == 0
+                    ? SignUpPersonal
+                    : index == 1
+                    ? SignUpGuardian
+                    : SignUpCredentials),
           ),
         ),
       ),

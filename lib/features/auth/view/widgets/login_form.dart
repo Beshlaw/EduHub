@@ -98,8 +98,6 @@ class _LoginFormState extends State<LoginForm> {
               ),
               ElevatedButton(
                 onPressed: () {
-                  // OLD UI LOGIC (commented as requested):
-                  // RoutesManager.toReplace(context, HomeScreen.routeName);
                   context.read<LoginCubit>().submitLogin(
                     username: _usernameController.text,
                     password: _passwordController.text,
