@@ -4,9 +4,7 @@ import 'package:edu_hub/core/widgets/password_text_form_field.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SignupPasswordForm extends StatefulWidget {
@@ -21,7 +19,7 @@ class _SignupPasswordFormState extends State<SignupPasswordForm> {
   @override
   Widget build(BuildContext context) {
     return Form(
-      key: context.read<SignUpCubit>().credentialsFormKey,
+      key: context.signUpCubit.credentialsFormKey,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
@@ -36,7 +34,7 @@ class _SignupPasswordFormState extends State<SignupPasswordForm> {
             formField: PasswordTextFormField(
               controller: _passwordController,
               onChanged: (value) {
-                context.read<SignUpCubit>().password = value;
+                context.signUpCubit.password = value;
               },
               validator: (password) {
                 if (password == null || password.isEmpty) {

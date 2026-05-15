@@ -39,26 +39,17 @@ class SignupBodyBuilder extends StatelessWidget {
                 SignupFooter(
                   onPressed: () {
                     if (state is SignUpPersonal &&
-                        context
-                            .read<SignUpCubit>()
-                            .personalInfoFormKey
-                            .currentState!
+                        context.signUpCubit.personalInfoFormKey.currentState!
                             .validate()) {
-                      context.read<SignUpCubit>().goForward();
+                      context.signUpCubit.goForward();
                     } else if (state is SignUpGuardian &&
-                        context
-                            .read<SignUpCubit>()
-                            .guardianFormKey
-                            .currentState!
+                        context.signUpCubit.guardianFormKey.currentState!
                             .validate()) {
-                      context.read<SignUpCubit>().goForward();
+                      context.signUpCubit.goForward();
                     } else if (state is SignUpCredentials &&
-                        context
-                            .read<SignUpCubit>()
-                            .credentialsFormKey
-                            .currentState!
+                        context.signUpCubit.credentialsFormKey.currentState!
                             .validate()) {
-                      context.read<SignUpCubit>().goForward();
+                      context.signUpCubit.goForward();
                     }
                   },
                   child: state is SignUpCredentials

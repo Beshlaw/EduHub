@@ -3,11 +3,9 @@ import 'package:edu_hub/core/widgets/label_form_field.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SignupPersonalForm extends StatefulWidget {
@@ -29,14 +27,14 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
 
   @override
   void initState() {
-    nameController.text = context.read<SignUpCubit>().name;
-    nationalIDController.text = context.read<SignUpCubit>().nationalID;
-    emailController.text = context.read<SignUpCubit>().email;
-    phoneNumberController.text = context.read<SignUpCubit>().phoneNumber;
-    countryController.text = context.read<SignUpCubit>().country;
-    governmentController.text = context.read<SignUpCubit>().government;
-    cityController.text = context.read<SignUpCubit>().city;
-    religionController.text = context.read<SignUpCubit>().religion;
+    nameController.text = context.signUpCubit.name;
+    nationalIDController.text = context.signUpCubit.nationalID;
+    emailController.text = context.signUpCubit.email;
+    phoneNumberController.text = context.signUpCubit.phoneNumber;
+    countryController.text = context.signUpCubit.country;
+    governmentController.text = context.signUpCubit.government;
+    cityController.text = context.signUpCubit.city;
+    religionController.text = context.signUpCubit.religion;
     super.initState();
   }
 
@@ -56,7 +54,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
   @override
   Widget build(BuildContext context) {
     return Form(
-      key: context.read<SignUpCubit>().personalInfoFormKey,
+      key: context.signUpCubit.personalInfoFormKey,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
@@ -71,7 +69,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             formField: TextFormField(
               controller: nameController,
               onChanged: (value) {
-                context.read<SignUpCubit>().name = value;
+                context.signUpCubit.name = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -92,7 +90,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               controller: nationalIDController,
               onChanged: (value) {
-                context.read<SignUpCubit>().nationalID = value;
+                context.signUpCubit.nationalID = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -111,7 +109,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             formField: TextFormField(
               controller: emailController,
               onChanged: (value) {
-                context.read<SignUpCubit>().email = value;
+                context.signUpCubit.email = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -133,7 +131,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
               keyboardType: TextInputType.number,
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               onChanged: (value) {
-                context.read<SignUpCubit>().phoneNumber = value;
+                context.signUpCubit.phoneNumber = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -154,7 +152,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             label: context.text.Country,
             formField: TextFormField(
               onChanged: (value) {
-                context.read<SignUpCubit>().country = value;
+                context.signUpCubit.country = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -173,7 +171,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             label: context.text.Government,
             formField: TextFormField(
               onChanged: (value) {
-                context.read<SignUpCubit>().government = value;
+                context.signUpCubit.government = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -192,7 +190,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             label: context.text.City,
             formField: TextFormField(
               onChanged: (value) {
-                context.read<SignUpCubit>().city = value;
+                context.signUpCubit.city = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {
@@ -211,7 +209,7 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
             label: context.text.Religion,
             formField: TextFormField(
               onChanged: (value) {
-                context.read<SignUpCubit>().religion = value;
+                context.signUpCubit.religion = value;
               },
               validator: (value) {
                 if (value == null || value.isEmpty) {

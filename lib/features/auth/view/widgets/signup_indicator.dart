@@ -3,7 +3,6 @@ import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SignupIndicator extends StatelessWidget {
@@ -19,13 +18,13 @@ class SignupIndicator extends StatelessWidget {
         steps.length,
         (index) => GestureDetector(
           onTap: () {
-            context.read<SignUpCubit>().toggleChange(steps[index]);
+            context.signUpCubit.toggleChange(steps[index]);
           },
           child: SignupIndicatorItem(
             step: steps[index],
             number: index + 1,
             isActive:
-                context.read<SignUpCubit>().state.runtimeType ==
+                context.signUpCubit.state.runtimeType ==
                 (index == 0
                     ? SignUpPersonal
                     : index == 1

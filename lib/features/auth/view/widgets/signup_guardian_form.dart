@@ -3,11 +3,9 @@ import 'package:edu_hub/core/widgets/label_form_field.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
-import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
 class SignupGuardianForm extends StatefulWidget {
@@ -25,11 +23,11 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
   final workPlaceController = TextEditingController();
   @override
   void initState() {
-    nameController.text = context.read<SignUpCubit>().gname;
-    nationalIDController.text = context.read<SignUpCubit>().gNationalID;
-    phoneNumberController.text = context.read<SignUpCubit>().gPhoneNumber;
-    jobController.text = context.read<SignUpCubit>().gJob;
-    workPlaceController.text = context.read<SignUpCubit>().gWorkPlace;
+    nameController.text = context.signUpCubit.gname;
+    nationalIDController.text = context.signUpCubit.gNationalID;
+    phoneNumberController.text = context.signUpCubit.gPhoneNumber;
+    jobController.text = context.signUpCubit.gJob;
+    workPlaceController.text = context.signUpCubit.gWorkPlace;
     super.initState();
   }
 
@@ -46,7 +44,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
   @override
   Widget build(BuildContext context) {
     return Form(
-      key: context.read<SignUpCubit>().guardianFormKey,
+      key: context.signUpCubit.guardianFormKey,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
@@ -67,7 +65,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
                 return null;
               },
               onChanged: (value) {
-                context.read<SignUpCubit>().gname = value;
+                context.signUpCubit.gname = value;
               },
               decoration: InputDecoration(
                 hintText: context.text.Enteryourfullname,
@@ -88,7 +86,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
                 return null;
               },
               onChanged: (value) {
-                context.read<SignUpCubit>().gNationalID = value;
+                context.signUpCubit.gNationalID = value;
               },
               decoration: InputDecoration(
                 hintText: context.text.EnternationalID,
@@ -111,7 +109,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
                 return null;
               },
               onChanged: (value) {
-                context.read<SignUpCubit>().gPhoneNumber = value;
+                context.signUpCubit.gPhoneNumber = value;
               },
               decoration: InputDecoration(
                 hintText: context.text.Enteryourphonenumber,
@@ -130,7 +128,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
                 return null;
               },
               onChanged: (value) {
-                context.read<SignUpCubit>().gJob = value;
+                context.signUpCubit.gJob = value;
               },
               decoration: InputDecoration(
                 hintText: context.text.Enterguardianjob,
@@ -149,7 +147,7 @@ class _SignupGuardianFormState extends State<SignupGuardianForm> {
                 return null;
               },
               onChanged: (value) {
-                context.read<SignUpCubit>().gWorkPlace = value;
+                context.signUpCubit.gWorkPlace = value;
               },
               decoration: InputDecoration(
                 hintText: context.text.Mansoura,
