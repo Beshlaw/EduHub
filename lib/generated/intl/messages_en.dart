@@ -82,6 +82,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Confirm New Password",
     ),
     "ConfirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "Confirmpasswordisrequired": MessageLookupByLibrary.simpleMessage(
+      "Confirm password is required",
+    ),
     "Confirmyourpassword": MessageLookupByLibrary.simpleMessage(
       "Confirm your password",
     ),
@@ -193,6 +196,7 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "IDCards": MessageLookupByLibrary.simpleMessage("ID Cards"),
     "Job": MessageLookupByLibrary.simpleMessage("Job"),
+    "Jobisrequired": MessageLookupByLibrary.simpleMessage("Job is required"),
     "Level": MessageLookupByLibrary.simpleMessage("Level"),
     "LogOut": MessageLookupByLibrary.simpleMessage("Log Out"),
     "Login": MessageLookupByLibrary.simpleMessage("Login"),
@@ -231,6 +235,22 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "Passwordisrequired": MessageLookupByLibrary.simpleMessage(
       "Password is required",
+    ),
+    "Passwordmustbeatleast8characters": MessageLookupByLibrary.simpleMessage(
+      "Password must be at least 8 characters",
+    ),
+    "Passwordmustcontainalowercaseletter": MessageLookupByLibrary.simpleMessage(
+      "Password must contain a lowercase letter",
+    ),
+    "Passwordmustcontainanumber": MessageLookupByLibrary.simpleMessage(
+      "Password must contain a number",
+    ),
+    "Passwordmustcontainanuppercaseletter":
+        MessageLookupByLibrary.simpleMessage(
+          "Password must contain an uppercase letter",
+        ),
+    "Passwordsdonotmatch": MessageLookupByLibrary.simpleMessage(
+      "Passwords do not match",
     ),
     "Pay": MessageLookupByLibrary.simpleMessage("Pay"),
     "PaySelectedFees": MessageLookupByLibrary.simpleMessage(
@@ -373,6 +393,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Welcome to the Smart Quiz",
     ),
     "WorkPlace": MessageLookupByLibrary.simpleMessage("Work Place"),
+    "WorkPlaceisrequired": MessageLookupByLibrary.simpleMessage(
+      "Work Place is required",
+    ),
     "WriteyouranswerhereBeasdetailedaspossible":
         MessageLookupByLibrary.simpleMessage(
           "Write your answer here... Be as detailed as possible to get a higher score",

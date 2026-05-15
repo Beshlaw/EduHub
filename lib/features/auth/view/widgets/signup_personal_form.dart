@@ -6,6 +6,7 @@ import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/features/auth/viewmodel/signup/cubit/sign_up_cubit.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gap/gap.dart';
 
@@ -87,6 +88,8 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
           LabelFormField(
             label: context.text.NationalID,
             formField: TextFormField(
+              keyboardType: TextInputType.number,
+              inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               controller: nationalIDController,
               onChanged: (value) {
                 context.read<SignUpCubit>().nationalID = value;
@@ -127,6 +130,8 @@ class _SignupPersonalFormState extends State<SignupPersonalForm> {
           LabelFormField(
             label: context.text.PhoneNumber,
             formField: TextFormField(
+              keyboardType: TextInputType.number,
+              inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               onChanged: (value) {
                 context.read<SignUpCubit>().phoneNumber = value;
               },

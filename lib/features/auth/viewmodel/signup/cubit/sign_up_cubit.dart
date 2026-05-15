@@ -21,7 +21,7 @@ class SignUpCubit extends Cubit<SignUpState> {
   String gPhoneNumber = '';
   String gJob = '';
   String gWorkPlace = '';
-  String gPassword = '';
+  String password = '';
   void goForward() {
     if (state is SignUpPersonal) {
       emit(SignUpGuardian());
@@ -44,7 +44,7 @@ class SignUpCubit extends Cubit<SignUpState> {
           gPhoneNumber: gPhoneNumber,
           gJob: gJob,
           gWorkPlace: gWorkPlace,
-          gPassword: gPassword,
+          gPassword: password,
         ),
       );
     }

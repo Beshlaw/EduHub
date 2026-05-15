@@ -6,9 +6,13 @@ class PasswordTextFormField extends StatefulWidget {
     super.key,
     required this.hintText,
     this.controller,
+    this.onChanged,
+    this.validator,
   });
   final String hintText;
   final TextEditingController? controller;
+  final void Function(String)? onChanged;
+  final String? Function(String?)? validator;
 
   @override
   State<PasswordTextFormField> createState() => _PasswordTextFormFieldState();
@@ -25,7 +29,9 @@ class _PasswordTextFormFieldState extends State<PasswordTextFormField> {
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      onChanged: widget.onChanged,
       controller: widget.controller,
+      validator: widget.validator,
       obscureText: _isObscure,
       decoration: InputDecoration(
         hintText: widget.hintText,

@@ -213,5 +213,13 @@
     "Countryisrequired": "Country is required",
     "Governmentisrequired": "Government is required",
     "Cityisrequired": "City is required",
-    "Religionisrequired": "Religion is required"
+    "Religionisrequired": "Religion is required",
+    "Jobisrequired": "Job is required",
+    "WorkPlaceisrequired": "Work Place is required",
+    "Passwordmustcontainanumber": "Password must contain a number",
+    "Passwordmustcontainanuppercaseletter": "Password must contain an uppercase letter",
+    "Passwordmustcontainalowercaseletter": "Password must contain a lowercase letter",
+    "Passwordmustbeatleast8characters": "Password must be at least 8 characters",
+    "Passwordsdonotmatch": "Passwords do not match",
+    "Confirmpasswordisrequired": "Confirm password is required"
 }

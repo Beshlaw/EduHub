@@ -1762,6 +1762,86 @@ class S {
       args: [],
     );
   }
+
+  /// `Job is required`
+  String get Jobisrequired {
+    return Intl.message(
+      'Job is required',
+      name: 'Jobisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Work Place is required`
+  String get WorkPlaceisrequired {
+    return Intl.message(
+      'Work Place is required',
+      name: 'WorkPlaceisrequired',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password must contain a number`
+  String get Passwordmustcontainanumber {
+    return Intl.message(
+      'Password must contain a number',
+      name: 'Passwordmustcontainanumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password must contain an uppercase letter`
+  String get Passwordmustcontainanuppercaseletter {
+    return Intl.message(
+      'Password must contain an uppercase letter',
+      name: 'Passwordmustcontainanuppercaseletter',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password must contain a lowercase letter`
+  String get Passwordmustcontainalowercaseletter {
+    return Intl.message(
+      'Password must contain a lowercase letter',
+      name: 'Passwordmustcontainalowercaseletter',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password must be at least 8 characters`
+  String get Passwordmustbeatleast8characters {
+    return Intl.message(
+      'Password must be at least 8 characters',
+      name: 'Passwordmustbeatleast8characters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Passwords do not match`
+  String get Passwordsdonotmatch {
+    return Intl.message(
+      'Passwords do not match',
+      name: 'Passwordsdonotmatch',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm password is required`
+  String get Confirmpasswordisrequired {
+    return Intl.message(
+      'Confirm password is required',
+      name: 'Confirmpasswordisrequired',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
