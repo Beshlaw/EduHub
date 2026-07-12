@@ -1,13 +1,18 @@
+import 'package:edu_hub/features/home/model/dashboard_response_model.dart';
 import 'package:edu_hub/features/home/view/widgets/home_custom_container.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
+import 'package:edu_hub/features/home/viewmodel/cubit/dashboard_cubit.dart';
 import 'package:flutter/cupertino.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 class InsightsGrid extends StatelessWidget {
   const InsightsGrid({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final Data data =
+        (context.read<DashboardCubit>().state as DashboardLoaded).data;
     return GridView(
       physics: NeverScrollableScrollPhysics(),
       shrinkWrap: true,
@@ -19,25 +24,27 @@ class InsightsGrid extends StatelessWidget {
       ),
       children: [
         HomeTopContainer(
-          title: '156',
+          title: '${data.totalCreditHours}',
           subtitle: 'Credit Hours',
           color: kOrange,
           icon: CupertinoIcons.book,
         ),
         HomeTopContainer(
-          title: '8',
+          title: data.closestUpcomingExam == false
+              ? 'none'
+              : '${data.closestUpcomingExam}',
           subtitle: 'Days to Exam',
           color: kPink,
           icon: CupertinoIcons.calendar,
         ),
         HomeTopContainer(
-          title: '3.85',
+          title: data.cgpa,
           subtitle: 'GPA',
           color: kGreen,
           icon: CupertinoIcons.star,
         ),
         HomeTopContainer(
-          title: '12',
+          title: '${data.coursesInYourGrade}',
           subtitle: 'Current Courses',
           color: kLightBlue,
           icon: CupertinoIcons.book,

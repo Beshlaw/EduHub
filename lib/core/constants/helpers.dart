@@ -148,3 +148,9 @@ List<String> getSummaryLengths(BuildContext context) => [
   context.text.Medium,
   context.text.Long,
 ];
+
+String kCapitalize(String text) {
+  if (text.isEmpty) return text;
+
+  return text[0].toUpperCase() + text.substring(1);
+}

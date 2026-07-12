@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'package:edu_hub/core/constants/strings_constants.dart';
+import 'package:edu_hub/core/constants/app_constants.dart';
 import 'package:edu_hub/features/fees/model/academic_fee_model.dart';
 import 'package:edu_hub/features/fees/model/payment_method_model.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -11,7 +11,7 @@ class PaymentCubit extends Cubit<PaymentState> {
 
   int totalFees = 0;
   Set<int> selectedFees = {};
-  String selectedPaymentMethod = StringsConstants.paymentMethod1;
+  String selectedPaymentMethod = AppConstants.paymentMethod1;
 
   void addFees(AcademicFeeModel fee) {
     selectedFees.add(fee.id);

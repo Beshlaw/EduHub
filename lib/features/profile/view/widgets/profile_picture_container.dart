@@ -1,14 +1,16 @@
+import 'package:edu_hub/core/constants/helpers.dart';
 import 'package:edu_hub/core/widgets/container_big_shadow.dart';
 import 'package:edu_hub/core/constants/app_sizes.dart';
 import 'package:edu_hub/core/constants/colors.dart';
 import 'package:edu_hub/core/extensions/text_extensions.dart';
 import 'package:edu_hub/core/constants/shadows.dart';
+import 'package:edu_hub/features/profile/models/profile_response_model.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:gap/gap.dart';
 
 class ProfilePictureContainer extends StatelessWidget {
-  const ProfilePictureContainer({super.key});
-
+  const ProfilePictureContainer({super.key, required this.data});
+  final Data data;
   @override
   Widget build(BuildContext context) {
     return ContainerBigShadow(
@@ -64,32 +66,32 @@ class ProfilePictureContainer extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'data',
+                    '${kCapitalize(data.fname)} ${kCapitalize(data.lname)}',
                     style: context.textTheme.bodyMedium!.copyWith(
                       color: kBodyText,
                     ),
                   ),
                   Text(
-                    '${context.text.NationalID}: 123456789',
+                    '${context.text.NationalID}: ${data.nationalId}',
                     style: context.textTheme.labelSmall!.copyWith(
                       color: kDescription,
                     ),
                   ),
                   Text(
-                    '${context.text.StudentID}: 123456789',
+                    '${context.text.StudentID}: ${data.username}',
                     style: context.textTheme.labelSmall!.copyWith(
                       color: kDescription,
                     ),
                   ),
                   Text(
-                    'data',
+                    data.faculty.toUpperCase(),
                     style: context.textTheme.labelSmall!.copyWith(
                       color: kDescription,
                     ),
                   ),
 
                   Text(
-                    'data',
+                    data.department.toUpperCase(),
                     style: context.textTheme.labelSmall!.copyWith(
                       color: kDescription,
                     ),

@@ -1,4 +1,8 @@
+import 'dart:developer';
+
+import 'package:edu_hub/core/constants/app_constants.dart';
 import 'package:edu_hub/core/routing/routes_manager.dart';
+import 'package:edu_hub/core/utils/app_shared_preferences.dart';
 import 'package:edu_hub/core/widgets/Drawer/custom_drawer.dart';
 import 'package:edu_hub/core/widgets/custom_all_app_bar/custom_all_app_bar.dart';
 import 'package:edu_hub/features/auth/view/screens/login_screen.dart';
@@ -16,10 +20,15 @@ class ProfileScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final List<Widget> pages = [PersonalInformationPage(), ChangePasswordForm()];
+    final List<Widget> pages = [
+      PersonalInformationPage(),
+      ChangePasswordForm(),
+    ];
     return BlocListener<ProfileCubit, ProfileState>(
       listener: (context, state) {
         if (state.navigateToLogin) {
+          AppPreferences().removeData(AppConstants.token);
+          log('Token removed from shared preferences');
           context.read<ProfileCubit>().consumeLogoutNavigation();
           RoutesManager.toReplace(context, LoginScreen.routeName);
         }

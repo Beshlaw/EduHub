@@ -12,9 +12,11 @@ import 'package:edu_hub/features/fees/viewmodel/payment/payment_cubit.dart';
 import 'package:edu_hub/features/forgot_password/view/pages/forget_password_screen.dart';
 import 'package:edu_hub/features/forgot_password/viewmodel/forgot_password_cubit.dart';
 import 'package:edu_hub/features/home/view/pages/home_screen.dart';
+import 'package:edu_hub/features/home/viewmodel/cubit/dashboard_cubit.dart';
 import 'package:edu_hub/features/onboarding/view/pages/onboarding_screen.dart';
 import 'package:edu_hub/features/profile/view/pages/profile_screen.dart';
 import 'package:edu_hub/features/profile/viewmodel/profile_cubit.dart';
+import 'package:edu_hub/features/profile/viewmodel/profile_data_cubit.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_answers_screen.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_questions_screen.dart';
 import 'package:edu_hub/features/quizzes/view/pages/quizzes_screen.dart';
@@ -49,9 +51,15 @@ class Routes {
     AcademicAchievementsScreen.routeName: () =>
         const AcademicAchievementsScreen(),
     AiAssistantScreen.routeName: () => const AiAssistantScreen(),
-    HomeScreen.routeName: () => const HomeScreen(),
-    ProfileScreen.routeName: () => BlocProvider(
-      create: (context) => ProfileCubit(),
+    HomeScreen.routeName: () => BlocProvider(
+      create: (context) => DashboardCubit(),
+      child: HomeScreen(),
+    ),
+    ProfileScreen.routeName: () => MultiBlocProvider(
+      providers: [
+        BlocProvider(create: (context) => ProfileCubit()),
+        BlocProvider(create: (context) => ProfileDataCubit()),
+      ],
       child: const ProfileScreen(),
     ),
     QuizzesScreen.routeName: () => const QuizzesScreen(),

@@ -24,12 +24,12 @@ class ChangePasswordForm extends StatelessWidget {
               style: context.textTheme.titleLarge!.copyWith(color: kTitleText),
             ),
             Gap(AppHeights.as32),
-            LabelFormField(
-              label: context.text.CurrentPassword,
-              formField: PasswordTextFormField(
-                hintText: context.text.Entercurrentpassword,
-              ),
-            ),
+            // LabelFormField(
+            //   label: context.text.CurrentPassword,
+            //   formField: PasswordTextFormField(
+            //     hintText: context.text.Entercurrentpassword,
+            //   ),
+            // ),
             LabelFormField(
               label: context.text.NewPassword,
               formField: PasswordTextFormField(

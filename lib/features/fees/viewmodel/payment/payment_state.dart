@@ -34,16 +34,16 @@ final class PaymentFeesSelect extends PaymentState {
 final class PaymentMethodSelect extends PaymentState {
   final List<PaymentMethodModel> paymentMethods = [
     PaymentMethodModel(
-      title: StringsConstants.paymentMethod1,
-      subtitle: StringsConstants.paymentMethoddes1,
+      title: AppConstants.paymentMethod1,
+      subtitle: AppConstants.paymentMethoddes1,
     ),
     PaymentMethodModel(
-      title: StringsConstants.paymentMethod2,
-      subtitle: StringsConstants.paymentMethoddes2,
+      title: AppConstants.paymentMethod2,
+      subtitle: AppConstants.paymentMethoddes2,
     ),
     PaymentMethodModel(
-      title: StringsConstants.paymentMethod3,
-      subtitle: StringsConstants.paymentMethoddes3,
+      title: AppConstants.paymentMethod3,
+      subtitle: AppConstants.paymentMethoddes3,
     ),
   ];
   final int totalFees;

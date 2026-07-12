@@ -221,5 +221,6 @@
     "Passwordmustcontainalowercaseletter": "Password must contain a lowercase letter",
     "Passwordmustbeatleast8characters": "Password must be at least 8 characters",
     "Passwordsdonotmatch": "Passwords do not match",
-    "Confirmpasswordisrequired": "Confirm password is required"
+    "Confirmpasswordisrequired": "Confirm password is required",
+    "Refresh": "Refresh"
 }

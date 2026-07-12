@@ -1842,6 +1842,11 @@ class S {
       args: [],
     );
   }
+
+  /// `Refresh`
+  String get Refresh {
+    return Intl.message('Refresh', name: 'Refresh', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

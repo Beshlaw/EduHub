@@ -1,0 +1,534 @@
+{
+  "info": {
+    "_postman_id": "a0172632-2bff-4cb4-9e97-5c4b38b9ce3d",
+    "name": "EduHub_mobile",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35059553",
+    "_collection_link": "https://go.postman.co/collection/35059553-a0172632-2bff-4cb4-9e97-5c4b38b9ce3d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Parse the JSON response body\r",
+              "const responseData = pm.response.json();\r",
+              "\r",
+              "// Extract the token (adjust 'access_token' to match your exact key name)\r",
+              "const token = responseData.token;\r",
+              "\r",
+              "// Store the token in a variable named \"my_auth_token\"\r",
+              "pm.collectionVariables.set(\"token\", token);\r",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"nour@gmail.com\", \r\n    \"pass\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}?action=login",
+          "host": [
+            "{{base_url}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "login"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "auth": {
+          "type": "oauth2",
+          "oauth2": [
+            {
+              "key": "addTokenTo",
+              "value": "header",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"uname\": \"student_test2026\",\r\n    \"pass\": \"SecurePass123!\",\r\n    \"fname\": \"John\",\r\n    \"lname\": \"Doe\",\r\n    \"Afname\": \"جون\",\r\n    \"Alname\": \"دو\",\r\n    \"national_id\": 30102030405067,\r\n    \"dob\": \"2005-05-12\",\r\n    \"grade\": 1,\r\n    \"section\": 3,\r\n    \"address\": \"123 Main Street\",\r\n    \"faculty\": \"Engineering\",\r\n    \"department\": \"Computer Science\",\r\n    \"city\": \"Mansoura\",\r\n    \"year\": \"First Year\",\r\n    \"phone\": 201001234567,\r\n    \"government\": \"Dakahlia\",\r\n    \"gender\": \"Male\",\r\n    \"email_address\": \"john.doe@example.com\",\r\n    \"date_of_birth\": \"2005-05-12\",\r\n    \"parent_fname\": \"Robert\",\r\n    \"parent_lname\": \"Doe\",\r\n    \"parent_national_id\": 27508070605043,\r\n    \"parent_phone_number\": \"+201119876543\",\r\n    \"parent_government\": \"Dakahlia\",\r\n    \"parent_city\": \"Mansoura\",\r\n    \"parent_job\": \"Civil Engineer\",\r\n    \"parent_job_location\": \"Mansoura City Council\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=register",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "register"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Forget Password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n    \"email\": \"test@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=forget_pass",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "forget_pass"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Rest Password",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"new_pass\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=reset_pass",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "reset_pass"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dashboard",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=dashboard",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "dashboard"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Notificationsnotifications",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}?action=notifications",
+          "host": [
+            "{{base_url}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "notifications"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Profile",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=profile_out",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "profile_out"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Profile Update - TODO Later",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}?action=profile_in",
+          "host": [
+            "{{base_url}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "profile_in"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Exam",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=exam",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "exam"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Exam questions",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"exam_id\" : 39\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=exam_q",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "exam_q"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Fees",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=fees",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "fees"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Courses",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url0}}?action=courses",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "courses"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AI_chat_req",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "{{token}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url0}}?action=ai_chat",
+          "host": [
+            "{{base_url0}}"
+          ],
+          "query": [
+            {
+              "key": "action",
+              "value": "ai_chat"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "oauth2",
+    "oauth2": [
+      {
+        "key": "tokenType",
+        "value": "",
+        "type": "string"
+      },
+      {
+        "key": "accessToken",
+        "value": "{{token}}",
+        "type": "string"
+      },
+      {
+        "key": "addTokenTo",
+        "value": "header",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "base_url",
+      "value": ""
+    },
+    {
+      "key": "base_url0",
+      "value": ""
+    }
+  ]
+}

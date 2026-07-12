@@ -1,9 +1,10 @@
-import 'dart:ui';
-
-
 class AppConstants {
- static const String appName = 'My App';
- static const List<Locale> supportedLocales = [Locale('en'), Locale('ar')];
- static const String localeKey = 'app_locale';
- static const String themeKey = 'app_theme';
+  static const String appName = 'EduHub';
+  static String paymentMethod1 = 'Fawry';
+  static String paymentMethod2 = 'Credit Card';
+  static String paymentMethod3 = 'Instapay';
+  static String paymentMethoddes1 = 'Pay via any Fawry outlet';
+  static String paymentMethoddes2 = 'Credit or Debit Card';
+  static String paymentMethoddes3 = 'Fast bank transfer';
+  static String token = 'token';
 }
